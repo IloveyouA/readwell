@@ -1,0 +1,790 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="form-action 'none'; base-uri 'self'"><meta name=viewport content="width=device-width, initial-scale=1"><meta name="description" content="Practise IELTS reading with instant feedback, highlighting, vocabulary and flashcards."><title>Readwell — IELTS Reading</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f3;color:#202e2c;font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--g:#116450;--line:#dce3df}header,footer,.row,button,.bar,nav{display:flex;align-items:center;gap:12px}header{background:white;border-bottom:1px solid var(--line);height:72px;padding:0 max(4vw,calc((100vw - 1480px)/2))}button,input,select{font:inherit;color:inherit;border:1px solid #d3ddd7;border-radius:9px;background:white;padding:10px 14px;min-width:0}button{cursor:pointer;justify-content:center;gap:8px;font-size:14px;font-weight:550;white-space:nowrap}button:hover{background:#eef5f1}button:disabled{opacity:.4;cursor:default}svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}strong{font:bold 27px Georgia;letter-spacing:-1px;color:#143f36}.push{margin-left:auto}.sep{height:23px;border-left:1px solid var(--line);margin:0 6px}.muted{color:#63726d}.plain{border:0;padding:7px;background:transparent}#timer{font-variant-numeric:tabular-nums;font-size:16px}main{width:min(92%,1480px);margin:auto}nav{height:84px}#choose{font-size:21px;font-weight:650;letter-spacing:-.5px;padding:8px 0}#kind{font-size:15px;color:#546762}section{display:grid;grid-template-columns:1.17fr 1fr;gap:22px;height:calc(100dvh - 182px)}article{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 3px 7px #1f493305;min-width:0}.bar{font-size:17px;font-weight:630;border-bottom:1px solid var(--line);padding:0 26px;min-height:62px;gap:10px}.bar>svg{color:var(--g);width:21px;height:21px}.scroll{overflow:auto;scrollbar-width:thin;scrollbar-color:#ced9d3 transparent;flex:1}#reading{padding:26px 32px}h1{font: bold clamp(31px,3vw,46px)/1.08 Georgia;letter-spacing:-1.4px;margin:0;color:#163f35;position:relative;max-width:68%}.scene{position:relative;display:flex;align-items:center;min-height:126px;margin:-26px -32px 23px;padding:24px 32px;background:linear-gradient(105deg,#f0f6ef,#e3eee5);overflow:hidden}.scene svg{width:auto;height:100%;position:absolute;right:0;bottom:0;stroke:none}.scene:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#eff6ee 20%,transparent 75%)}.scene h1{z-index:1}p{font:1.16em/1.72 Georgia,serif;margin:0 0 1.1em;color:#2b3331}#form{padding:22px 26px}.hint{background:#edf5f0;border-radius:9px;padding:14px 16px;line-height:1.5;font-size:14px;color:#254f43}label{display:grid;grid-template-columns:28px 1fr;gap:9px 12px;margin:21px 0;line-height:1.52;font-weight:500}label b{border-radius:50%;background:#e6f2ec;color:var(--g);height:28px;display:grid;place-items:center;font-size:14px}label span{align-self:center}label input,label select,label small{grid-column:2;width:100%;font-weight:400}input::placeholder{color:#88928f}input:focus,select:focus,button:focus-visible{outline:2px solid var(--g);outline-offset:1px}footer{border-top:1px solid var(--line);padding:16px 26px;box-shadow:0 -5px 15px #28413804}.primary,.primary:hover{background:var(--g);color:white;border:0;padding:14px 24px;font-size:15px}.primary:hover{background:#094c3c}#count{font-size:13px;font-weight:500;color:#566762}progress{width:78px;height:6px;border:0;border-radius:6px;overflow:hidden;background:#e5ece8}progress::-webkit-progress-bar{background:#e5ece8}progress::-webkit-progress-value{background:var(--g)}img{display:block;width:100%;margin-bottom:18px}.good{color:#086240}.bad{color:#ac3e27}.bad input,.bad select{border-color:#ce6954}.good input,.good select{border-color:#369270}dialog{width:min(600px,94%);border:0;border-radius:16px;padding:24px;color:inherit}dialog::backdrop{background:#102f2966}#list{height:50vh;overflow:auto;margin-top:14px}#list button{width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;justify-content:flex-start;text-align:left;white-space:normal;padding:15px 8px}#list small{margin-left:auto;white-space:nowrap}#search{width:100%}#score{font-size:16px;color:var(--g);font-weight:bold}#tabs{display:none}#reset{color:#52645f}#source{margin:10px auto}#zoom{gap:4px}#zoom button{color:#485e56}#zoom button:first-child{font-size:13px}#zoom button:last-child{font-size:17px}
+@media(max-width:820px){header{height:62px;gap:7px}.desktop,.sep,nav .muted{display:none}strong{font-size:23px}nav{height:64px;gap:7px}nav button{padding:8px}#choose{font-size:18px}#kind{font-size:12px;max-width:35%}#tabs{display:flex;margin-bottom:12px}#tabs button{flex:1}section{display:block;height:calc(100dvh - 188px)}article{height:100%}article+article,section.answering article:first-child{display:none}section.answering article+article{display:flex}.bar{min-height:50px;font-size:15px;padding:0 16px}#form,#reading{padding:15px}.scene{margin:-15px -15px 18px;padding:20px;min-height:105px}.scene svg{right:-60px}.scene:after{background:linear-gradient(90deg,#eff6ee 25%,transparent)}p{font-size:1.08em}footer{padding:12px 15px}progress{width:46px}#score{font-size:13px}.primary{padding:12px 15px}#timer{font-size:14px;padding:3px}.row{gap:6px}}
+#kind,#choose{overflow:hidden;text-overflow:ellipsis}#choose{white-space:normal;text-align:left}label small:empty{display:none}#play{display:flex}@media(max-width:820px){#kind{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}#choose{font-size:16px;line-height:1.15;max-height:58px}nav{gap:5px}#group{max-width:46%}footer{gap:5px}footer button{font-size:13px!important;padding:10px!important}}
+#account{padding:11px 15px}#login{max-width:430px}#auth label{display:flex;flex-direction:column}#auth p{font:14px/1.55 -apple-system,sans-serif;color:#53635f;margin-top:18px}#auth button{width:100%}#error,#warning{color:#963712;margin:12px 0}#history{max-height:41vh;overflow:auto;margin-top:12px}#history button{width:100%;align-items:flex-start;flex-direction:column;white-space:normal;text-align:left;border-width:0 0 1px;border-radius:0;padding:14px 4px}#history small{color:#53635f}#owner{overflow-wrap:anywhere}#medals{white-space:pre-wrap}#login,#progressView{max-height:90dvh}
+@media(max-width:520px){#account,#library{font-size:12px;padding:9px 7px}header{gap:5px}header strong{font-size:19px}header>svg{width:26px!important}#timer{gap:3px;font-size:12px}#timer>svg{display:none}}
+@media(max-width:360px){header strong{display:none}}
+#marker{color:var(--g);font-size:13px}#marker svg{border-bottom:3px solid #f0c74f}#palette{position:fixed;z-index:10;left:50%;transform:translateX(-50%);bottom:16px;background:white;border:1px solid var(--line);border-radius:15px;padding:12px 16px;box-shadow:0 4px 28px #102f2930}#palette small{display:block;margin-bottom:8px;color:#405b51}#palette .row{gap:7px}#palette button{padding:7px 9px;font-size:13px}#palette button[aria-label]{width:30px;height:30px;border-radius:50%;border-color:#0002}mark{cursor:pointer;color:inherit;border-radius:3px}.yellow,[data-color=yellow]{background:#ffe887}.mint,[data-color=mint]{background:#a0edc6}.rose,[data-color=rose]{background:#ffc3d3}.figure{position:relative;overflow:hidden;margin:18px 0}.figure img{margin:0}.scene:after{pointer-events:none}.page,.subhead{font:600 1.05em/1.4 -apple-system,sans-serif;color:var(--g);margin:24px 0 14px}.page{border-bottom:1px solid var(--line);padding-bottom:10px}.short{margin-bottom:.6em}summary{color:var(--g);cursor:pointer;margin:18px 0}#reading p,.scene h1,#form label span{user-select:text;-webkit-user-select:text;overflow-wrap:anywhere}#reading h1{max-width:85%}#reading p{white-space:pre-wrap}#reading .short{line-height:1.5}
+@media(max-width:1050px){#marker span{display:none}.bar{gap:5px}#zoom button{padding:5px}}@media(max-width:820px){#palette{bottom:8px}#reading h1{max-width:94%}}@media(max-width:380px){.bar{padding:0 9px;font-size:14px}}
+body{--g:#095f50;--line:#dce5e1;background:#f3f6f4;color:#1d302b}
+button,input,select{min-height:44px;border-radius:10px;transition:background .14s,border-color .14s,box-shadow .14s}button{font-weight:600;letter-spacing:-.15px}button:enabled:active{transform:translateY(1px)}button:disabled{opacity:.5}button:focus-visible,summary:focus-visible,input:focus,select:focus{outline:3px solid #23816b;outline-offset:2px}
+button.primary{background:#095f50;color:white;box-shadow:0 2px 3px #19463412}button.primary:hover{background:#06473d}
+header{gap:14px}header strong{font-size:26px}header .muted{font-weight:500}#timer{font-weight:550;gap:8px}#play svg{width:16px;color:var(--g)}#timer,#library,#account{height:44px}#account{padding-inline:18px}
+nav{height:78px;gap:8px}nav .sep{margin-inline:10px}#choose{font-size:20px;line-height:1.25}#choose:hover{background:none;color:var(--g)}#choose svg{width:17px}#kind{font-size:14px;color:#51645f}
+nav button:not(#choose){padding:9px 14px;min-width:44px}#prev,#next{box-shadow:0 1px 2px #203b3007}
+section{height:calc(100dvh - 174px);gap:20px;grid-template-columns:minmax(0,1.19fr) minmax(390px,1fr)}
+article{box-shadow:0 2px 5px #16382b05;border-radius:17px}
+.bar{font-size:16px;letter-spacing:-.2px;position:relative;min-height:60px;padding:0 24px}.bar button{min-width:42px}#marker{padding-inline:10px}#zoom{gap:0;position:relative;padding-left:8px}#zoom:before{content:"";height:19px;position:absolute;left:0;width:1px;background:var(--line)}
+#reading h1{font-size:clamp(30px,2.8vw,44px);max-width:78%;line-height:1.09;text-wrap:balance;letter-spacing:-1px}.scene:after{background:linear-gradient(90deg,#eff6ee 28%,#eff6ee88 59%,transparent 84%)}.scene svg{max-height:165px}
+#reading p{line-height:1.68}#reading .short{line-height:1.55}#reading details{margin:22px 0;overflow:auto}summary{font-size:14px;font-weight:550;border:1px solid var(--line);padding:14px;border-radius:10px;margin:0 0 12px;background:#f6f9f7}#source{width:100%;margin:0}
+#count{font-size:13px;color:#425b52;letter-spacing:0}progress{position:absolute;width:100%;height:3px;left:0;bottom:-2px;z-index:1;background:transparent}progress::-webkit-progress-bar{background:transparent}progress::-moz-progress-bar{background:var(--g)}
+#jump{max-width:90px;font-size:13px;padding:4px 7px;min-height:36px;background:#edf5f1;color:var(--g);border-color:transparent}
+#form{padding:22px 24px}.hint{background:#eef5f1;color:#284c42;padding:14px 16px;line-height:1.55}#form label{margin:20px 0 24px;gap:10px 12px;font-size:15px;line-height:1.48}#form label:last-child{margin-bottom:4px}#form label b{font-size:13px}#form label span{font-weight:530;color:#1f302c}
+input:not([type=checkbox]),select{border-color:#b4c5be;padding:10px 13px;line-height:1.45}input::placeholder{color:#677872}input:not([type=checkbox]):hover,select:hover{border-color:#659182}
+input[type=checkbox]{min-height:0;width:18px;height:18px;vertical-align:middle;accent-color:var(--g)}#form .good input,#form .good select{background:#f3faf6;border-color:#56a483}#form .bad input,#form .bad select{background:#fff8f5;border-color:#d48472}#form .bad b{background:#fce7df;color:#98371e}#form small{font-size:14px;font-weight:550;overflow-wrap:anywhere}
+footer{padding:13px 22px;gap:8px;flex-wrap:wrap}#reset{color:#4c6059}#score:not(:empty){order:-1;width:100%;text-align:center;font-size:14px;padding:6px;background:#eaf5ef;border-radius:7px}#check{padding:13px 21px}
+#tabs{background:#e2ebe6;border-radius:12px;padding:4px;gap:4px}#tabs button{background:none;border:0;color:#435e54}#tabs .primary{background:white;color:#075646;box-shadow:0 1px 4px #1946351a}
+dialog{padding:26px;border-radius:20px;max-height:90dvh;box-shadow:0 25px 90px #0c322b33}dialog::backdrop{background:#102d266b;backdrop-filter:blur(3px)}dialog strong{font-size:26px}dialog [aria-label=Close]{width:44px;background:#f1f5f3;border-radius:50%;font-size:17px}dialog [aria-label=Close]:hover{background:#e4eee9}#list,#history{padding:4px}#list button,#history button{line-height:1.45;gap:8px;padding:14px 10px;font-weight:500}#list button[aria-current=true]{background:#eaf4ef;color:#075847;border-radius:9px}#list small{color:#476257;font-size:12px;font-weight:550}#list button:focus-visible,#history button:focus-visible{outline-offset:-3px}#auth label{margin:16px 0;gap:6px;font-size:14px;font-weight:600}#auth p{margin-bottom:18px}#error:empty{margin:8px}#swap{margin-top:7px;color:var(--g)}#owner{color:var(--g)}#progressView h3{font-size:16px;margin-bottom:10px}#stats{font-size:14px;color:#53635f}
+#palette{padding:10px 12px;bottom:auto;top:74px;max-width:98vw;box-shadow:0 6px 28px #17352a22}#palette .row{gap:2px}#palette button{min-height:44px;padding-inline:8px}#palette button[aria-label]{min-width:42px;border:0;box-shadow:inset 0 0 0 7px white;border-radius:50%}#palette button[aria-label]:hover{outline:1px solid #567366}#palette small{display:block;text-align:center;margin:3px 0 5px}#palette button:disabled{cursor:default}
+#warning{position:fixed;bottom:10px;left:5%;background:#fff3e8;padding:12px;z-index:15}
+@media(max-width:1050px){.bar{padding:0 15px;gap:6px}#form{padding:18px}#marker{padding:7px}#jump{max-width:76px}}
+@media(max-width:820px){header{gap:8px}nav{height:64px}section{height:calc(100dvh - 198px);min-height:310px}#choose{font-size:17px}#kind{font-size:12px}nav button:not(#choose){padding:7px}.bar{min-height:54px;font-size:15px}#reading h1{max-width:90%;font-size:30px}.scene:after{background:linear-gradient(90deg,#eff6ee 25%,#eff6ee80 70%,transparent)}#reading p{font-size:1.11em}#form label{font-size:15px}input:not([type=checkbox]),select{font-size:16px}footer{padding:10px 14px}#check{font-size:14px!important;padding:11px 16px!important}#palette{top:8px}dialog{padding:18px}}
+@media(max-width:540px){header{gap:5px;padding:0 12px}header strong{font-size:20px}header>svg{width:28px!important}#timer{font-size:13px;gap:4px}#account{font-size:13px;padding:8px}#library{padding:0;width:42px}#library span,#timer>svg{display:none}#kind{max-width:33%}#group{padding-inline:6px}#count{font-size:12px}.bar{gap:4px;padding-inline:12px}#zoom{padding-left:3px}#zoom button{min-width:38px}#reading h1{font-size:28px}#reading .scene{min-height:110px}#list button{font-size:13px}#jump{max-width:68px}}
+@media(max-width:365px){header strong{display:none}.bar>svg{display:none}#form{padding:14px}#form label{gap:8px}#reading h1{font-size:26px}#kind{display:none}#palette button{padding-inline:5px}#palette{padding:8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+dialog>.row:first-child{gap:16px;margin-bottom:18px}dialog>.row:first-child button{flex-shrink:0}#progressView{width:min(530px,94vw);padding:26px 28px 22px}#progressView>.row:first-child{margin:0 0 14px}#identity{display:flex;gap:10px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line)}#initial{display:grid;place-items:center;background:#dfefe5;color:#105345;border-radius:50%;width:36px;height:36px;flex:none;font-weight:650}#progressView h3{margin:22px 0 10px}#summary{justify-content:space-between;flex-wrap:wrap;font-size:14px;color:#51645c;gap:6px}#completion{position:static;display:block;height:7px;background:#e3eee8;border-radius:6px;margin:12px 0 0}#history:empty{display:none}#history{margin-top:14px;max-height:30vh}#profileActions{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:18px;margin-top:24px}#logout{color:#384f47;border-color:#c8d6cf}#backReading{padding:12px 18px}#sessionNotice{font:14px/1.5 sans-serif;margin-top:12px}#progressView #medals{line-height:1.55}#auth{margin-top:16px}
+@media(max-width:500px){#progressView{padding:18px}#profileActions{gap:8px}#profileActions button{padding:10px;font-size:14px}#progressView #summary,#stats{font-size:13px}#progressView h3{margin-top:18px}}
+@media(max-width:340px){#logout svg{display:none}}
+#palette{inset:auto;transform:none;position:fixed;align-items:center;gap:1px;width:max-content;padding:4px 6px;border-radius:28px;border:1px solid #d7e2dd;background:#fff;box-shadow:0 3px 7px #153e300c,0 9px 26px #153e301a;color:#38564e}
+#palette:not([hidden]){display:flex}
+#palette button[aria-label]{border:none;background:transparent;box-shadow:none;padding:0;min-width:0;width:36px;height:36px;min-height:36px;outline-offset:0}
+#palette button[aria-label]:enabled:hover{outline:none;background:#edf3f0}
+#palette button[data-color=clear]:enabled:hover{color:#ae3926;background:#fff0ec}
+#palette button:disabled{opacity:.36}
+#palette span{height:19px;width:1px;background:#dbe4e0;margin:0 5px}
+#palette i{width:22px;height:22px;border-radius:50%;background:var(--tone);box-shadow:inset 0 0 0 1px #142f2310}
+#palette [data-color=yellow]{--tone:#ffda55}
+#palette [data-color=mint]{--tone:#71d9ae}
+#palette [data-color=rose]{--tone:#ff99b7}
+#palette svg{width:18px;height:18px;stroke-width:1.75}
+#marker[aria-expanded=true],#marker.active{background:#eaf3ee}
+#marker svg{border-color:var(--ink,#f0c74f)}
+@media(pointer:coarse){#palette button[aria-label]{width:44px;height:44px}}
+#vocab{border:0;color:#145848;padding:8px 10px;gap:7px}
+#vocab svg{width:20px;height:20px}
+#palette #define{padding:0 10px;width:auto;border-radius:20px;font-size:13px;color:var(--g);gap:5px;min-width:0}
+#palette #define[hidden],#palette #define[hidden]+span,#words [hidden],#fetching[hidden]{display:none}
+#words{width:min(510px,95vw);max-height:90dvh;overscroll-behavior:contain}
+#words .vhead{margin-bottom:14px}
+#lookup{display:flex;gap:8px}
+#lookup input{flex:1;background:#fafcfa;font-size:16px}
+#lookup button{padding:0;width:46px}
+#wordNav{border-bottom:1px solid var(--line);gap:15px;margin:8px 0 19px}
+#wordNav button{color:#52645e;border-radius:0;padding:0 2px;border-bottom:2px solid transparent}
+#wordNav button.on{border-color:var(--g);color:var(--g)}
+#wordContent{font-size:15px;line-height:1.55;overflow-wrap:anywhere}
+#wordContent h2{font:bold 30px/1.15 Georgia;margin:0;color:#18463b;letter-spacing:-.7px;min-width:0}
+#wordContent h3{font-size:15px;margin:18px 0 8px}
+#wordContent p{font:inherit;margin:7px 0}
+#wordContent small{font-size:13px;color:#586b63}
+#wordContent .wordline{gap:6px;flex-wrap:wrap;margin-bottom:9px}
+.wordline button{min-width:42px;color:var(--g)}
+.wordline button svg{flex:none}
+#wordContent .keep{padding:8px 12px;border-color:#b8d3c8;background:#f1f8f4}
+#wordContent .keep[aria-pressed=true]{background:var(--g);color:white}
+#wordContent .pos{color:#155846;font-weight:600;font-size:13px;margin-right:8px}
+#wordContent .usage{border-left:3px solid #c6ded3;padding:1px 14px;margin:12px 0}
+#wordContent .usage p{font:17px/1.5 Georgia,serif}
+#wordContent em{font-weight:600;font-style:normal;color:#075747;background:#e4f4ea}
+#wordContent .phrases{display:flex;flex-wrap:wrap;gap:7px}
+#wordContent .phrases span{padding:5px 10px;border-radius:7px;color:#234e41;background:#ecf4ef;font-size:14px}
+#wordContent .wordlink{width:100%;border-radius:0;justify-content:space-between;text-align:left;padding:12px 3px;border:0;border-bottom:1px solid var(--line);white-space:normal;color:#1c493f}
+#wordContent .wordlink span{font-size:16px;min-width:0}
+#wordContent .wordlink small{display:block;font-weight:400;margin-top:3px}
+#wordContent .cardFace{padding:24px 12px;border-radius:14px;background:#edf5f0;text-align:center;margin:10px 0 14px}
+#wordContent .cardFace h2{margin:12px auto}
+#wordContent .cardFace p{font:17px/1.55 Georgia,serif}
+#wordContent .reviewButtons{display:flex;gap:10px}
+#wordContent .reviewButtons button{flex:1;padding:12px 10px}
+#wordContent a,#credits a{color:#095f50;text-underline-offset:3px}
+#wordContent .outside{font-size:13px;margin-top:18px;display:inline-block}
+#credits{font-size:13px;line-height:1.6;color:#536962;margin-top:14px}
+#credits summary{font-size:13px;padding:8px 0;margin:0;border:0;background:transparent;color:inherit}
+#credits pre{white-space:pre-wrap;font:inherit}
+#fetching{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:white;box-shadow:0 6px 24px #153e302a;z-index:5;display:flex;gap:10px;align-items:center;width:max-content;max-width:90vw}
+#reading .selectable{cursor:text}
+#reading .figure img{margin:0 auto;display:block;max-width:100%;height:auto}
+#reading .figure{margin:14px auto 22px;overflow:auto}
+@media(max-width:960px){#vocab span{display:none}#vocab{padding:6px;width:40px}}
+@media(max-width:460px){header{padding-inline:8px;gap:3px}#vocab,#library{width:37px}header strong{font-size:18px}#account{padding-inline:7px}#words{padding:17px}#palette #define{padding-inline:7px}#palette #define svg{display:none}}
+@media(max-width:400px){header>svg{display:none}}
+@media(max-width:345px){#palette button[aria-label]{min-width:0;width:36px}#palette span{margin-inline:3px}}
+#wordContent .keep{transition:none}
+@media(max-width:460px){#wordContent h2{font-size:24px}#wordContent .wordline{gap:3px}#wordContent .keep{font-size:13px;padding:8px 10px}}
+#reading .figure img{cursor:zoom-in}
+#enlarge{width:min(1100px,96vw);max-height:90dvh;padding:14px}
+#enlarge .row{margin-bottom:10px}
+#enlarge .wide{overflow:auto;max-height:70dvh}
+#enlarge img{margin:0 auto}
+#enlarge .wide img.full{width:auto;min-width:100%}
+#auth #passLabel{margin-bottom:6px}#auth .passField{position:relative;margin-bottom:18px}#auth #password{width:100%;padding-right:50px}#auth #reveal{position:absolute;right:2px;top:1px;width:44px;height:44px;color:#45635b}#auth #slash{display:none}#auth #password[type=text]+#reveal #slash{display:inline}#auth input:-webkit-autofill{-webkit-text-fill-color:#173d33;caret-color:#173d33}#auth #authInfo{margin-top:6px}</style>
+<header><svg style="width:36px;height:36px" viewBox="0 0 36 36" aria-hidden=true><path fill="#116450" stroke="none" d="M2 8Q10 8 16.5 14V32Q10 27 2 27ZM34 8Q26 8 19.5 14V32Q26 27 34 27Z"/><path fill="#87ad7b" stroke="none" d="M9 2Q18 3 18 12Q10 10 9 2M27 2Q27 9 19 12Q19 5 27 2"/></svg><strong>Readwell</strong><i class=sep></i><span class="muted desktop">IELTS Reading</span>
+<button class="push plain" id=timer aria-label="Start or pause stopwatch"><i data-i=clock></i><span id=time>00:00</span><span id=play></span></button><i class=sep></i><button id=vocab aria-label="Vocabulary" title="Vocabulary and flashcards"><svg viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1zM9 8h6m-3-3v6"/></svg><span>Vocabulary</span></button><button id=library aria-label="Task library"><i data-i=grid></i><span class=desktop>Task library</span></button><button class=primary id=account>Log in</button></header>
+<main><nav><button class=plain id=choose></button><i class=sep></i><span id=kind></span><button id=prev class=push aria-label=Previous><i data-i=left></i><span class=desktop>Previous</span></button><button id=next aria-label=Next><span class=desktop>Next</span><i data-i=right></i></button></nav>
+<div class=row id=tabs><button class=primary>Passage</button><button>Questions</button></div>
+<section><article><div class=bar><i data-i=book></i>Reading passage<button id=marker class="plain push" aria-label="Highlight text" title="Highlight text"><svg viewBox="0 0 24 24"><path d="m4 14 11-11 6 6-11 11zM6 16l-4 5h6l1-2M11 21h10"/></svg><span class=desktop>Highlight</span></button><div class=row id=zoom><button class=plain aria-label="Decrease size">A−</button><button class=plain aria-label="Increase size">A+</button></div></div><div class=scroll tabindex=0 aria-label="Reading passage" id=reading></div></article>
+<article><div class=bar><i data-i=edit></i>Questions<span class=push id=count></span><select hidden id=jump aria-label="Jump to question"></select><progress aria-label="Questions answered" value=0></progress></div><div class=scroll id=form></div><footer><button class=plain id=reset><i data-i=reset></i>Reset</button><span id=score role=status aria-live=polite></span><button id=check class="primary push"><i data-i=check></i>Check answers</button></footer></article></section></main>
+<dialog id=modal aria-label="Task library"><div class=row><strong>Task library</strong><button class="plain push" onclick="modal.close()" aria-label=Close>✕</button></div><div class=row style="margin-top:20px"><select id=group aria-label=Category></select><input id=search type=search placeholder="Search…" aria-label="Search tasks"></div><div id=list></div></dialog>
+<div hidden id=warning role=alert>Progress could not be saved. Check browser storage.</div>
+<dialog id=login aria-labelledby=authTitle><div class=row><strong id=authTitle>Log in</strong><button class="plain push" onclick="this.closest('dialog').close()" aria-label=Close>✕</button></div>
+<form id=auth method=post autocomplete=on aria-labelledby=authTitle><p id=authInfo>Use your local Readwell account in this browser. Clearing site data removes your progress.</p>
+<label for=username>Username<input id=username name=username type=text required maxlength=32 autocomplete=username autocorrect=off autocapitalize=none spellcheck=false autofocus></label>
+<label for=password id=passLabel>Password</label><div class=passField><input id=password name=password type=password autocomplete=current-password required minlength=8 autocapitalize=none spellcheck=false><button type=button id=reveal class=plain aria-label="Show password" title="Show password"><svg viewBox="0 0 24 24"><path d="M2 12Q12-4 22 12Q12 28 2 12Z"/><circle cx="12" cy="12" r="3"/><path id=slash d="M3 3l18 18"/></svg></button></div>
+<div id=copy hidden><input id=importGuest type=checkbox> <label for=importGuest style="display:inline">Copy guest progress into my account</label></div>
+<div role=status id=error></div><button class=primary type=submit id=submitLogin>Log in</button><button type=button class=plain id=swap></button></form></dialog>
+<dialog id=progressView aria-label="My progress"><div class=row><strong>My progress</strong><button class="plain push" onclick="this.closest('dialog').close()" aria-label=Close>✕</button></div>
+<div id=identity><span id=initial aria-hidden=true></span><b id=owner></b></div>
+<p hidden id=sessionNotice>This browser could not save your session. Refreshing may sign you out.</p>
+<h3>Achievements</h3><div id=medals class=hint></div>
+<h3>Completed tasks</h3><div class=row id=summary><span id=stats></span><span id=perfect></span></div>
+<progress id=completion aria-label="Completed tasks"></progress><div id=history></div>
+<div id=profileActions><button id=logout><svg viewBox="0 0 24 24" aria-hidden=true><path d="M10 4H4v16h6m5-13 5 5-5 5m5-5H9"/></svg>Log out</button><button class=primary id=backReading onclick="this.closest('dialog').close()">Continue reading</button></div></dialog>
+<dialog id=words aria-labelledby=vTitle>
+<div class="row vhead"><strong id=vTitle>Vocabulary</strong><button class="plain push" aria-label=Close onclick="this.closest('dialog').close()">✕</button></div>
+<form id=lookup><input id=query autocomplete=off autocapitalize=none maxlength=60 required placeholder="Look up a word" aria-label="English word"><button class=primary aria-label="Look up word"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button></form>
+<div id=wordNav class=row><button class=plain id=savedList>Saved words</button><button class=plain id=review>Flashcards</button></div>
+<div id=wordContent aria-live=polite></div>
+<details id=credits><summary>Dictionary sources</summary>Definitions include <a href="https://wordnet.princeton.edu/" target="_blank" rel="noopener noreferrer">Princeton WordNet 3.0</a> and Readwell entries. Examples and word combinations include material from the reading tasks, WordNet and <a href="https://tatoeba.org/en/downloads" target="_blank" rel="noopener noreferrer">Tatoeba’s CC0 English collection</a>. Automatically selected examples may use another sense of the word.<pre>WordNet Release 3.0
+
+This software and database is being provided to you, the LICENSEE, by  
+Princeton University under the following license.  By obtaining, using  
+and/or copying this software and database, you agree that you have  
+read, understood, and will comply with these terms and conditions.:  
+  
+Permission to use, copy, modify and distribute this software and  
+database and its documentation for any purpose and without fee or  
+royalty is hereby granted, provided that you agree to comply with  
+the following copyright notice and statements, including the disclaimer,  
+and that the same appear on ALL copies of the software, database and  
+documentation, including modifications that you make for internal  
+use or for distribution.  
+  
+WordNet 3.0 Copyright 2006 by Princeton University.  All rights reserved.  
+  
+THIS SOFTWARE AND DATABASE IS PROVIDED &quot;AS IS&quot; AND PRINCETON  
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR  
+IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON  
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-  
+ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE  
+OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT  
+INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR  
+OTHER RIGHTS.  
+  
+The name of Princeton University or Princeton may not be used in  
+advertising or publicity pertaining to distribution of the software  
+and/or database.  Title to copyright in this software, database and  
+any associated documentation shall at all times remain with  
+Princeton University and LICENSEE agrees to preserve same.  
+</pre></details>
+</dialog>
+<div id=fetching role=status hidden></div>
+<dialog id=enlarge aria-label="Exercise diagram"><div class=row><button id=full>Actual size</button><button class="plain push" aria-label=Close onclick="this.closest('dialog').close()">✕</button></div><div class=wide><img alt="Exercise diagram"></div></dialog>
+<aside hidden id=palette role=group aria-label="Highlight tools">
+<button id=define aria-label="Define selected word" hidden><i data-i=book></i>Define</button><span></span><button data-color=yellow aria-label=Yellow title="Highlight yellow"><i></i></button>
+<button data-color=mint aria-label=Green title="Highlight green"><i></i></button>
+<button data-color=rose aria-label=Pink title="Highlight pink"><i></i></button>
+<span></span>
+<button data-color=erase aria-label="Erase" title="Erase selected highlights"><svg viewBox="0 0 24 24"><path d="M10 20H6l-4-4a2 2 0 0 1 0-3L12 3a2 2 0 0 1 3 0l6 6a2 2 0 0 1 0 3l-8 8H10ZM7 8l9 9M12 20h10"/></svg></button>
+<button data-color=clear aria-label="Clear all highlights" title="Clear all highlights in this task"><svg viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 14q0 1 1 1h10q1 0 1-1l1-14M10 10v7m4-7v7"/></svg></button>
+</aside>
+<dialog id=confirmBox aria-labelledby=actionTitle><strong id=actionTitle></strong><p style="font:15px/1.6 -apple-system,sans-serif;margin:16px 0" id=actionText></p><div class=row><button class=push onclick="this.closest('dialog').close()">Cancel</button><button class=primary id=proceed>Clear</button></div></dialog><script>
+const tasks=[["Activities","On shaky ground",["Robert Mallet","two/2","primary/primary waves","molten lava","artificial/artificial earthquake"],["a0"],[]],["Activities","The Andes Mountains",["transport/transportation","temperate zone"],["a1"],[]],["Activities","Dengue: A fever from a bite",["two weeks/2 weeks","breakbone fever","Manila"],["a2"],[]],["Activities","What do whales feel?",["sense of touch/touch","freshwater dolphins","airborne flying fish"],["a3"],[]],["Activities","Malnutrition and children’s learning",["good maternal nutrition","illness","demographic structures","millions of children/children"],["a4"],[]],["Activities","Sleep",["restoration and repair","perceptions","random and chaotic"],["a5"],[]],["Activities","The digital native",["reach and connectivity","face-to-face communication","hybrid lives"],["a6"],[]],["Activities","Food production",["steel roller mill","brick oven","flavouring/flavoring"],["a7"],[]],["Activities","The Pharos lighthouse",["hydraulic lift","lantern","radius of 34 miles/34 miles","300 rooms/300","circular storey"],["a8"],[]],["Activities","Snow-makers",["compressed","tiny droplets","ice crystals"],["a9"],[]],["Activities","The changing nature of careers",["radial movement/radial","horizontal movement/horizontal","vertical movement"],["a10"],[]],["Activities","The dangers of air-conditioning",["cooling towers","air intake"],["a11"],[]],["Activities","The cloud messenger",["dizzy heights","major cumulus cloud","oxygen","6.5 °C/thousand metres/6.5"],["a12"],[]],["Activities","Hurricanes",["cold air","eye of calm winds/calm winds","spinning vortex"],["a13"],[]],["Activities","Mobile telephony",["paired spectrum","uplink","downlink"],["a14"],[]],["Activities","Coffee rust",["yellowish powdery lesions/powdery lesions","shoots","green coffee/coffee","leaves","bare","defoliation","nodes"],["a15"],[]],["Activities","The human eye",["cornea","macula","optic nerve"],["a16"],[]],["Activities","Building in a bag",["water","gas","dry out/dry","doors and windows"],["a17"],[]],["Activities","Paper money",["shells/shells Pacific Islanders/butter and salt","Chinese","Kublai Khan","Sweden","Bank of England","euro"],["a18"],[]],["Activities","Keeping food fresh",["calcium ascorbate","green bags/refrigerated trucks","14 days"],["a19"],[]],["Activities","Sydney Harbour Bridge",["cantilevered","riveted","pairs of hangers","road and railway","granite","for strength"],["a20"],[]],["Activities","The future of energy sources",["finite resource","methane","rosy","commercial outlets","new dawn","readily available","bright"],["a21"],[]],["Activities","Eating up the Titanic",["layered","communities","task","surface","iron compounds"],["a22"],[]],["Activities","Remote working",["ten metres/10 metres","100 metres","54 MB","£50/50","£40 and £60/40 and 60","travelling","reliable communication"],["a23"],[]],["Activities","Highlands and Islands",["A","D","B"],["a24"],[]],["Activities","The history of a cool image",["glare","image","rays"],["a25"],[]],["Activities","Swallows in migration",["complete mystery/mystery","random guess/guess","unanswered questions","same nest","stars","local landmarks"],["a26"],[]],["Activities","Learning and sleep",["improvement","described dreaming","scenarios"],["a27"],[]],["Activities","Wave energy",["irregular and oscillating/vibrating/irregular and vibrating","1890s","oscillating water columns","westerly","fluctuate","fishing industry"],["a28"],[]],["Activities","Handling work overload",["delegate the order","discretion","corporate vision","judgment/judgement","delegate more"],["a29"],[]],["Activities","What is a dinosaur?",["skeletal anatomy","eosuchians","two long bones"],["a30"],[]],["Activities","The history of the guitar",["spelling and pronunciation","500 years ago","exact date","shape and dimensions","patent"],["a31"],[]],["Activities","Overcoming the language barrier",["major consequences","surveys"],["a32"],[]],["Activities","Allergies",["eating","allergens","signs","medicines","anaphylaxis","identify","avoiding"],["a33"],[]],["Activities","Adult intelligence",["H","J","D","L","I"],["a34"],[]],["Activities","Life, but not as we know it",["size","never","mistake","planet","narrow","composition","defining"],["a35"],[]],["Activities","Television and violence",["watched TV","violently","six months/6 months","parents","number of hours","avoided TV","less TV"],["a36"],[]],["Activities","Oxbridge",["I","D","H","G"],["a37"],[]],["Activities","Rosetta Stone",["E","G","B","J","C"],["a38"],[]],["Activities","Aspirin",["E","G","D","H"],["a39"],[]],["Activities","Australian megafauna",["D","A","F","G"],["a40"],[]],["Activities","Climate change",["E","F","B"],["a41"],[]],["Activities","Metabolism",["x","vii","iii"],["a42"],[]],["Activities","Living standards",["x","iv","i"],["a43"],[]],["Activities","Robotics",["viii","vi"],["a44"],[]],["Activities","Taking soundings",["B","A","D","B"],["a45"],[]],["Activities","Why are so few tigers man-eaters?",["C","A","E","B","E"],["a46"],[]],["Activities","Jumping spiders",["E","D","F","D","B","A","B","B","F"],["a47"],[]],["Activities","Sleep apnea",["A","B","C","C","A"],["a48"],[]],["Activities","Hacked off",["A","C","B","C"],["a49"],[]],["Activities","Airports on water",["A","A","B","C","B"],["a50"],[]],["Activities","Volcanoes",["A","B","B","A"],["a51"],[]],["Activities","Biodiesel",["A","C","B","A","A"],["a52"],[]],["Activities","Inﬂuenza",["C","B","C"],["a53"],[]],["Activities","Scratching the surface",["B","C","A","B","A"],["a54"],[]],["Activities","Universities in Britain",["NU","UC","OU","OU","FP"],["a55"],[]],["Activities","Airports on water",["A","A","B","C","B"],["a56"],[]],["Activities","Life without death",["E","D","A","C"],["a57"],[]],["Activities","To MBA or not to MBA?",["C","A","B","A","A"],["a58"],[]],["Activities","Business organisations",["C","B","A","C","B"],["a59"],[]],["Activities","Dressed to dazzle",["D","G","C","A","B","F"],["a60"],[]],["Activities","Glaciers",["B","D","H","A","G"],["a61"],[]],["Activities","Movements of the planets",["E","D","B","B","E","D"],["a62"],[]],["Activities","The truth about lying",["A","C","A","B"],["a63"],[]],["Activities","The rocket",["A","A","B","E"],["a64"],[]],["Activities","Management",["C","A","C","B"],["a65"],[]],["Activities","Cure-all pills",["C","D","D"],["a66"],[]],["Activities","Trash trackers",["C","E"],["a67"],[]],["Activities","Organic food",["B","E","B","D"],["a68"],[]],["Activities","Children tested to destruction?",["C","C","D","B"],["a69"],[]],["Activities","The need for bushfires",["B","C","A"],["a70"],[]],["Activities","Britain’s cultural heritage",["C","B","A"],["a71"],[]],["Activities","What is an ASBO?",["C","E","E"],["a72"],[]],["Activities","The history of the biro",["D","A"],["a73"],[]],["Activities","Management structures",["C","A","C"],["a74"],[]],["Activities","Pottery production",["B","D"],["a75"],[]],["Activities","Shopping psychology",["Not given","True","Not given"],["a76"],[]],["Activities","Shedding light on it",["True","False","Not given","True"],["a77"],[]],["Activities","The British textile industry",["False","Not given","True","True"],["a78"],[]],["Activities","Microchips",["True","True","Not given","False","True"],["a79"],[]],["Activities","The value of a college degree",["False","True","True","Not given"],["a80"],[]],["Activities","Bilingualism in children",["False","False","Not given","True"],["a81"],[]],["Activities","Biofuels backlash",["False","True","False","Not given"],["a82"],[]],["Activities","Old dogs and new tricks",["False","True","True","True","Not given"],["a83"],[]],["Activities","What are shares for?",["True","Not given","True","False"],["a84"],[]],["Activities","Australian culture",["True","Not given","True","False","False","Not given"],["a85"],[]],["Activities","The Chinese bronze age",["True","Not given","False","Not given"],["a86"],[]],["Activities","The adolescent brain",["Not given","True","Not given","False","Not given","True"],["a87"],[]],["Activities","How consumers decide",["True","True","False","Not given","True","False"],["a88"],[]],["Activities","Children’s ideas about the rainforest",["False","False","True","True","False","Not given"],["a89"],[]],["Activities","Youth works",["No","Not given","Yes"],["a90"],[]],["Activities","Zoo conservation programmes",["Yes","Yes","Not given","No"],["a91"],[]],["Activities","Charities",["Yes","No","No","Not given"],["a92"],[]],["Activities","Plastic pollution",["Yes","No","Not given","Yes"],["a93"],[]],["Activities","E-ZPass",["Yes","Not given","No","Not given"],["a94"],[]],["Activities","Worldly wealth",["Not given","Yes","No","Yes","Not given","Yes"],["a95"],[]],["Activities","The search for the anti-aging pill",["No","Yes","Yes","Not given","Yes"],["a96"],[]],["Activities","The risks of cigarette smoke",["No","Not given","Yes","Not given"],["a97"],[]],["Activities","Video game research",["Not given","Yes","Not given","No","Yes"],["a98"],[]],["Activities","Superstitions",["No","No","Not given","Yes","No","Yes"],["a99"],[]],["Academic","Test 1",["B","C","B","F","D","A","E","A","B","A","C","competition model","2 percent/2%","I","F","E","D","True","False","Not given","True","Not given","G","B","C","A","i","vi","iii","vii","iv","ii","farming","sea mammals","fish","Thule","islands","nomadic","nature","imported"],["104","105","106","107","108","109"],[]],["Academic","Test 2",["True","False","Not given","True","False","Not given","True","pulleys/wooden pulleys","stone","sailors/accomplished sailors","glider/modern glider","flight","messages","False","Not given","True","Not given","True","True","False","G","E","B","A","K","F","D","C","A","B","D","F","I","B","A","D","A","E","B","C"],["110","111","112","113","114","115"],[]],["Academic","Test 3",["vii","i","v","ii","viii","Yes","No","Not given","No","B","C","A","C","B","A","D","D","Not given","Yes","No","Yes","D","H","C","E","B","True","Not given","True","False","A","C","B","D","A","D","Heat","leaf litter","screen","alcohol"],["116","117","118","119","120","121"],[]],["Academic","Test 4",["False","Not given","False","True","Not given","True","Not given","rich/only rich","commercial/commercial possibilities","mauve/mauve was/mauve is","Pullar/Robert Pullar","France/in France","malaria/malaria is","iv","vii","i","ii","several billion years","radio/radio waves/radio signals","1000/1000 stars","Yes","Yes","Not given","No","Not given","No","plants","breathing and reproduction","gills","dolphins","Not given","False","True","three measurements","graph/triangular graph","cluster","amphibious","half way","dry-land tortoises","D"],["122","123","124","125","126","127"],[]],["Academic","Test 5",["H","C","B","I","D","A","two decades","crowd/crowd noise","invisible/invisible disabilities/invisible disability","Objective 3","A","C","C","F","D","G","E","D","A","B","C","False","False","True","Not given","True","C","B","D","C","B","Yes","Yes","Not given","No","Not given","No","A","B","C"],["128","129","130","131","132","133"],[]],["Academic","Test 6",["iv","viii","vii","i","vi","ix","ii","Not given","True","False","False","Not given","True","A","D","F","D","B","D","E","A","C","books and activities","internal regulation/self-regulation","emotional awareness","spoon-feeding","B","H","L","G","D","C","D","A","D","Not given","No","Yes","Not given","No"],["134","135","136","137","138","139"],[]],["Academic","Test 7",["spread","10 times/ten times","below","fuel","seasons","homes/housing","True","False","True","True","Not given","False","False","transformation/change","young age","optimism","skills/techniques","negative emotions/negative feelings","E","C","G","A","E","C","G","H","C","D","C","B","A","F","G","A","B","D","Not given","Yes","No","Yes"],["140","141","142","143","144","145"],[]],["Academic","Test 8",["tea","reel","women","royalty","currency","paper","wool","monks","nylon","False","True","False","Not given","False","True","Not given","True","False","G","C","A","E","speed","plains","bottlenecks","corridor/passageway","D","B","G","C","B","E","A","F","beginner","arithmetic","intuitive","scientists","experiments","theorems"],["146","147","148","149","150","151"],[]],["Academic","Test 9",["False","Not given","Not given","True","A","C","B","A","B","D","B","E","F","B","A","B","D","C","True","True","Not given","True","False","C","A","E","vi","iv","ii","vii","i","v","E","G","B","F","No","Yes","Not given","Yes"],["152","153","154","155","156","157"],[]],["Academic","Test 10",["vi","ix","ii","viii","i","iv","D","B","D","A","managers and sportsmen/managers or sportsmen/managers/sportsmen","driving","pharmaceutical/pharmaceutical companies","True","False","Not given","True","False","D","F","B","H","E","A","G","B","G","D","J","B","I","C","asphalt","9","concrete","E","J","G","C","A"],["158","159","160","161","162","163","164"],[]],["General Training","Test 1",["Saturday and Tuesday","Saturday and Thursday","B","H","G","A","I","J","True","Not given","True","True","False","False","xi","iv","v","ix","viii","ii","vii","K","C","I","H","G","L","J","D","F","K","A","E","G","C","A","B","D","a thousand/over a thousand/1000","11 metres/11 meters"],["166","167","168","169","170","171"],[]],["General Training","Test 2",["E","B","E","D","A","F","C","False","True","Not given","True","True","Not given","False","website","officer","schedule","public","opinion","hours","needs","online networking","building trade","formal courses","Staff Development","job shadowing","targets","iii","v","i","viii","iv","ix","vii","drab/dull","perch","family","snapping sound","D","B"],["172","173","174","175","176","177"],[]],["General Training","Test 3",["850","0800","300","cats","2.5 hours/2 ½ hours","thick fog/severe storms","100","B","A","C","C","D","A","D","C","A","D","A","E","D","B","vi","vii","i","viii","v","ii","available","10000","stem","15/fifteen","cloth","trade","E","C","I","A","F","G","B and E/E and B"],["178","179","180","181","182","183"],[]],["General Training","Test 4",["main foyer","main entrance","west wing elevator/west wing lift","east wing elevator/east elevator","across the street","building manager","form/painting request form","29","21 August","37.50","East Bradfield","Bradfield Bank/visit Bradfield Bank","02233859387/call 02233859387","F","J","K","C","I","D","A","False","Not given","False","True","False","True","False","henge","Aubrey Holes","Avenue","Heel stone","B","A","C","B","A","C","C","B","C"],["184","185","186","187","188","189"],[]],["General Training","Test 5",["True","Not given","False","Not given","Not given","True","Not given","C","F","B","D","A","E","C","B","C","D","A","B","E","E","Learning centres","Youth Work team","debates","student common rooms","Poppins shops","induction course","v","viii","iii","x","vi","ii","official","unknown","secret","general","routine","clear","D, E, F, G"],["190","191","192","193","194","195"],[]],["Skills","Short answers · p. 54",["transport","temperate zone","around 65%/65%","selective crossbreeding/eliminating weaker varieties","where you live","politicians","money and inequality"],["0"],["Example 1 · 1","Example 1 · 2","Example 2 · 1","Example 2 · 2","Example 3 · 1","Example 3 · 2","Example 3 · 3"]],["Skills","Short answers · p. 55",["concrete","diameter","age and origin","volcanic eruptions","northern Scotland","geologists","wildebeest","football hooligans","flight or fight/fight or flight"],["1"],["Example 4 · 1","Example 4 · 2","Example 4 · 3","Example 4 · 4","Example 4 · 5","Example 4 · 6","Example 5 · 1","Example 5 · 2","Example 5 · 3"]],["Skills","Diagram labels · p. 57",["phonic lips","melon","echolocation","cockpit","drive shaft","main rotor","tail boom","tail rotor","landing skids","Grand Gallery","481","Queen's Chamber","two air channels/air channels"],["3"],["Example 1 · 1","Example 1 · 2","Example 1 · 3","Example 2 · 1","Example 2 · 2","Example 2 · 3","Example 2 · 4","Example 2 · 5","Example 2 · 6","Example 3 · 1","Example 3 · 2","Example 3 · 3","Example 3 · 4"]],["Skills","Diagram labels · p. 58",["convex lens","eyepiece","concave mirror","flat secondary mirror","sound waves","bionic ear","thin internal electrode/internal electrode","acoustic nerve","spread footing","vertical column","cast-iron plate","grillage/steel beams","thick concrete pad/concrete pad"],["4"],["Example 4 · 1","Example 4 · 2","Example 4 · 3","Example 4 · 4","Example 5 · 1","Example 5 · 2","Example 5 · 3","Example 5 · 4","Example 6 · 1","Example 6 · 2","Example 6 · 3","Example 6 · 4","Example 6 · 5"]],["Skills","Diagram labels · p. 59",["sail","narrow","locomotion","natural lighting","mechanical air-conditioning","stormwater","pitch irrigation"],["5"],["Example 7 · 1","Example 7 · 2","Example 7 · 3","Example 8 · 1","Example 8 · 2","Example 8 · 3","Example 8 · 4"]],["Skills","Flowcharts · p. 61",["mills","refineries","impurities","recovery","cattle","parallel","fiber/fibre","scraping","long fiber/long fibre","creativity","collaboration"],["7"],["Example 1 · 1","Example 1 · 2","Example 1 · 3","Example 1 · 4","Example 1 · 5","Example 2 · 1","Example 2 · 2","Example 2 · 3","Example 2 · 4","Example 3 · 1","Example 3 · 2"]],["Skills","Flowcharts · p. 62",["words and images","mass communication","exhibition","unique cultural institutions","yeast/bacteria","bacteria/yeast","protein","chemical solvents","holes/small holes"],["8"],["Example 4 · 1","Example 4 · 2","Example 4 · 3","Example 4 · 4","Example 5 · 1","Example 5 · 2","Example 5 · 3","Example 5 · 4","Example 5 · 5"]],["Skills","Flowcharts · p. 63",["basin/holding basin","particle filter","chlorine","high pressure","salts/dissolved salts","seawater/source","blending","unfit","schools","PE teachers","surplus","employment opportunities"],["9"],["Example 6 · 1","Example 6 · 2","Example 6 · 3","Example 6 · 4","Example 6 · 5","Example 6 · 6","Example 6 · 7","Example 7 · 1","Example 7 · 2","Example 7 · 3","Example 7 · 4","Example 7 · 5"]],["Skills","Flowcharts · p. 64",["leaves and stems","nodules burst","gravity separation","collection vat","IQ tests/intelligence","multifaceted approach","microbes","atmosphere","clouds","cooler","global warming"],["10"],["Example 8 · 1","Example 8 · 2","Example 8 · 3","Example 8 · 4","Example 9 · 1","Example 9 · 2","Example 10 · 1","Example 10 · 2","Example 10 · 3","Example 10 · 4","Example 10 · 5"]],["Skills","Tables · p. 66",["functional","junior to middle","short list/advertise","head-hunting/direct approach","instruments with strings","bows","triangular with strings/with strings/strings","lutes","lyres","four-sided frame","subdivided","struck","mathematical treatise","Principia","more local audience"],["12"],["Example 1 · 1","Example 1 · 2","Example 1 · 3","Example 1 · 4","Example 2 · 1","Example 2 · 2","Example 2 · 3","Example 2 · 4","Example 2 · 5","Example 2 · 6","Example 2 · 7","Example 2 · 8","Example 3 · 1","Example 3 · 2","Example 3 · 3"]],["Skills","Tables · p. 67",["filtered out","skin cancer","gradual improvement","acid rain","chronic respiratory illnesses/respiratory illnesses","factories","hormone balance","unleaded petrol","15 to 20 per cent/15-20%","40 percent/40%","6 percent/6%"],["13"],["Example 4 · 1","Example 4 · 2","Example 4 · 3","Example 4 · 4","Example 4 · 5","Example 4 · 6","Example 4 · 7","Example 4 · 8","Example 5 · 1","Example 5 · 2","Example 5 · 3"]],["Skills","Sentence completion · p. 69",["friend","lose body heat","occupied building","sociability","interrogation","pollution","stretching/wrinkling/shrinkage","60 per cent/60%","presentation","daily routine/routine","cultures"],["15"],["Example 1 · 1","Example 1 · 2","Example 1 · 3","Example 1 · 4","Example 1 · 5","Example 2 · 1","Example 2 · 2","Example 2 · 3","Example 3 · 1","Example 3 · 2","Example 3 · 3"]],["Skills","Summary completion · p. 71",["H","A","F","J","B","H","A","D","G"],["17"],["Example 1 · 1","Example 1 · 2","Example 1 · 3","Example 1 · 4","Example 2 · 1","Example 2 · 2","Example 2 · 3","Example 2 · 4","Example 2 · 5"]],["Skills","Sentence endings · p. 73",["E"],["19"],["Example 1"]],["Skills","Sentence endings · p. 74",["B","D","E"],["20"],["Example 2 · 1","Example 2 · 2","Example 2 · 3"]],["Skills","Paragraph headings · p. 77",["viii","iii","xi","i","v","x","ii","iv"],["23"],["Example 1 · 1","Example 1 · 2","Example 1 · 3","Example 1 · 4","Example 1 · 5","Example 1 · 6","Example 1 · 7","Example 1 · 8"]],["Skills","Paragraph matching · p. 79",["D","E","A","G","C"],["25"],["Example 1 · 1","Example 1 · 2","Example 1 · 3","Example 1 · 4","Example 1 · 5"]],["Skills","Classification · p. 81",["C","B","B","C","C","B","C","A"],["27"],["Example 1 · 1","Example 1 · 2","Example 1 · 3","Example 1 · 4","Example 2 · 1","Example 2 · 2","Example 2 · 3","Example 2 · 4"]],["Skills","Matching features · p. 84",["F","G","E","A","C","A","C","C","B","B"],["30"],["Example 1 · 1","Example 1 · 2","Example 1 · 3","Example 1 · 4","Example 2 · 1","Example 2 · 2","Example 2 · 3","Example 2 · 4","Example 2 · 5","Example 2 · 6"]],["Skills","Multiple choice · p. 86",["B"],["32"],["Example 1"]],["Skills","Multiple choice · p. 88",["B","D","C","C"],["34"],["Example 2","Example 3","Example 4","Example 5"]],["Skills","Multiple choice · p. 89",["D","C","A","B","C"],["35"],["Example 6","Example 7","Example 8","Example 9","Example 10"]],["Skills","Multiple choice · p. 90",["A","C","A","D","A"],["36"],["Example 11","Example 12","Example 13","Example 14","Example 15"]],["Skills","Multiple choice · p. 91",["D","A","B","B","E","B","D"],["37"],["Example 16","Example 17","Example 18","Example 19 · 1","Example 19 · 2","Example 20 · 1","Example 20 · 2"]],["Statements","Statement 1",["True"],["s1"],[]],["Statements","Statement 2",["True"],["s2"],[]],["Statements","Statement 3",["True"],["s3"],[]],["Statements","Statement 4",["True"],["s4"],[]],["Statements","Statement 5",["True"],["s5"],[]],["Statements","Statement 6",["True"],["s6"],[]],["Statements","Statement 7",["True"],["s7"],[]],["Statements","Statement 8",["Yes"],["s8"],[]],["Statements","Statement 9",["False"],["s9"],[]],["Statements","Statement 10",["True"],["s10"],[]],["Statements","Statement 11",["False"],["s11"],[]],["Statements","Statement 12",["False"],["s12"],[]],["Statements","Statement 13",["No"],["s13"],[]],["Statements","Statement 14",["No"],["s14"],[]],["Statements","Statement 15",["No"],["s15"],[]],["Statements","Statement 16",["Yes"],["s16"],[]],["Statements","Statement 17",["False"],["s17"],[]],["Statements","Statement 18",["False"],["s18"],[]],["Statements","Statement 19",["True"],["s19"],[]],["Statements","Statement 20",["Yes"],["s20"],[]],["Statements","Statement 21",["No"],["s21"],[]],["Statements","Statement 22",["No"],["s22"],[]],["Statements","Statement 23",["True"],["s23"],[]],["Statements","Statement 24",["True"],["s24"],[]],["Statements","Statement 25",["False"],["s25"],[]],["Statements","Statement 26",["False"],["s26"],[]],["Statements","Statement 27",["Not given"],["s27"],[]],["Statements","Statement 28",["No"],["s28"],[]],["Statements","Statement 29",["True"],["s29"],[]],["Statements","Statement 30",["True"],["s30"],[]],["Statements","Statement 31",["False"],["s31"],[]],["Statements","Statement 32",["False"],["s32"],[]],["Statements","Statement 33",["True"],["s33"],[]],["Statements","Statement 34",["True"],["s34"],[]],["Statements","Statement 35",["False"],["s35"],[]],["Statements","Statement 36",["False"],["s36"],[]],["Statements","Statement 37",["True"],["s37"],[]],["Statements","Statement 38",["True"],["s38"],[]],["Statements","Statement 39",["True"],["s39"],[]],["Statements","Statement 40",["False"],["s40"],[]],["Statements","Statement 41",["False"],["s41"],[]],["Statements","Statement 42",["False"],["s42"],[]],["Statements","Statement 43",["Not given"],["s43"],[]],["Statements","Statement 44",["True"],["s44"],[]],["Statements","Statement 45",["True"],["s45"],[]],["Statements","Statement 46",["Not given"],["s46"],[]],["Statements","Statement 47",["False"],["s47"],[]],["Statements","Statement 48",["Not given"],["s48"],[]],["Statements","Statement 49",["Not given"],["s49"],[]],["Statements","Statement 50",["True"],["s50"],[]],["Statements","Statement 51",["True"],["s51"],[]],["Statements","Statement 52",["True"],["s52"],[]],["Statements","Statement 53",["True"],["s53"],[]],["Statements","Statement 54",["True"],["s54"],[]],["Statements","Statement 55",["Not given"],["s55"],[]],["Statements","Statement 56",["False"],["s56"],[]],["Statements","Statement 57",["True"],["s57"],[]],["Statements","Statement 58",["True"],["s58"],[]],["Statements","Statement 59",["True"],["s59"],[]],["Statements","Statement 60",["Not given"],["s60"],[]],["Statements","Statement 61",["True"],["s61"],[]],["Statements","Statement 62",["True"],["s62"],[]],["Statements","Statement 63",["False"],["s63"],[]],["Statements","Statement 64",["Not given"],["s64"],[]],["Statements","Statement 65",["True"],["s65"],[]],["Statements","Statement 66",["Not given"],["s66"],[]],["Statements","Statement 67",["False"],["s67"],[]],["Statements","Statement 68",["False"],["s68"],[]],["Statements","Statement 69",["False"],["s69"],[]],["Statements","Statement 70",["Not given"],["s70"],[]],["Statements","Statement 71",["Yes"],["s71"],[]],["Statements","Statement 72",["Yes"],["s72"],[]],["Statements","Statement 73",["Yes"],["s73"],[]],["Statements","Statement 74",["Yes"],["s74"],[]],["Statements","Statement 75",["No"],["s75"],[]],["Statements","Statement 76",["No"],["s76"],[]],["Statements","Statement 77",["Yes"],["s77"],[]],["Statements","Statement 78",["Yes"],["s78"],[]],["Statements","Statement 79",["Not given"],["s79"],[]],["Statements","Statement 80",["Not given"],["s80"],[]],["Statements","Statement 81",["Yes"],["s81"],[]],["Statements","Statement 82",["Yes"],["s82"],[]],["Statements","Statement 83",["Yes"],["s83"],[]],["Statements","Statement 84",["Yes"],["s84"],[]],["Statements","Statement 85",["No"],["s85"],[]],["Statements","Statement 86",["No"],["s86"],[]],["Statements","Statement 87",["Not given"],["s87"],[]],["Statements","Statement 88",["No"],["s88"],[]],["Statements","Statement 89",["Not given"],["s89"],[]],["Statements","Statement 90",["Yes"],["s90"],[]],["Statements","Statement 91",["Yes"],["s91"],[]],["Statements","Statement 92",["Yes"],["s92"],[]],["Statements","Statement 93",["Not given"],["s93"],[]],["Statements","Statement 94",["No"],["s94"],[]],["Statements","Statement 95",["Yes"],["s95"],[]],["Statements","Statement 96",["No"],["s96"],[]],["Statements","Statement 97",["Yes"],["s97"],[]],["Statements","Statement 98",["No"],["s98"],[]],["Statements","Statement 99",["No"],["s99"],[]],["Statements","Statement 100",["Yes"],["s100"],[]]],books={},figures={},taskParts=["0","0","0","0","0","0","0","0","1","1","1","1","1","1","1","1","2","2","2","2","2","2","2","2","3","3","3","3","3","3","3","3","4","4","4","4","4","4","4","4","5","5","5","5","5","5","5","5","6","6","6","6","6","6","6","6","7","7","7","7","7","7","7","7","8","8","8","8","8","8","8","8","9","9","9","9","9","9","9","9","10","10","10","10","10","10","10","10","11","11","11","11","11","11","11","11","12","12","12","12","100","101","102","103","104","105","106","107","108","109","110","111","112","113","114","200","200","200","200","201","201","201","201","202","202","202","202","203","203","203","203","204","204","204","204","205","205","205","205","300","300","300","300","300","300","300","300","300","300","300","300","300","300","300","300","300","300","300","300","301","301","301","301","301","301","301","301","301","301","301","301","301","301","301","301","301","301","301","301","302","302","302","302","302","302","302","302","302","302","302","302","302","302","302","302","302","302","302","302","303","303","303","303","303","303","303","303","303","303","303","303","303","303","303","303","303","303","303","303","304","304","304","304","304","304","304","304","304","304","304","304","304","304","304","304","304","304","304","304"],passages=[["The attempt to understand, measure and predict earthquakes is by no means a modern fascination. Ancient wisdom thought earthquakes were the result of underground winds, while others blamed them fire spirits living deep underground. It was not until the mid-1800s that Robert Mallet, an Irish engineer, concluded that earthquakes were caused by the movement of plates beneath the earth's surface.","It is now scientifically accepted that earthquakes are the result of underground volcanic forces pushing just beneath the surface, building up until a sudden release of pressure causes a movement of the tectonic plates which cover the earth. These movements are known as shock waves and can be classified into two different categories: primary and secondary.","Primary waves, also called compression waves, travel upwards through the earth and through the earth's crust creating the epicentre of a volcano. They are the most powerful waves and the first to register on a seismograph. Secondary waves travel along the earth's crust moving considerably slower than compression waves as they spread the shock-wave energy from the epicentre outwards. There are three types of earthquake: tectonic, volcanic or artificial. Tectonic earthquakes are caused by movements of the earth's plates far below the surface which make up the crust of the earth. As the plates move over a bed of molten lava, the friction they cause can result in massive shock waves, and, as a result, tectonic earthquakes are the most powerful and destructive. Volcanic earthquakes are generally much smaller and less intense and often signal the creation of a volcano. Finally, there are artificial earthquakes caused by underground atomic testing or the building of new reservoirs, although these rarely cause much damage.","Contrary to what is portrayed in many movies, the main reason for injury or death from an earthquake is being struck by falling objects. With an earthquake's ability to collapse buildings, bridges and any other artificial constructions, people in heavily built-up areas such as Tokyo are particularly vulnerable; but there are other effects. Earthquakes can trigger a number of secondary natural disasters such as flooding, fires or landslides, and the effects are just as dangerous."],["The Andes create an environment of extreme climate and weather conditions. The region's climate is influenced by water and air currents that flow north from Antarctica along the Pacific coast. The ocean current, called the Peru Current, brings extremely cold water that is full of food to the surface, supporting a rich supply of fish, birds and sea life. But the cold Peru Current causes clouds to release moisture before they reach land, creating one of the driest deserts in the world along the west coast of South America. The winds, cooled by the Peru Current, then warmed by the coastal plains, do not produce significant amounts of rain until they rise high into the Andes, where rain falls at certain times in the mountain valleys of the western slope.","The Andes Mountains stretch from Colombia to Chile, creating three distinct areas - the costa (coast), the sierra (mountains), and the selva (tropical rainforest). The costa is a strip of land bordered by the Pacific Ocean to the west. One of the driest deserts in the world, it is crossed by many rivers that run down from the mountains and can be used for irrigation. The western slope of the sierra is extremely dry.","Although the Andes create extreme weather conditions and make transport difficult, they have hidden advantages that Andean people have learned to use. The difference in altitude between the mountain tops and valley bottoms can be thousands of feet, creating wide differences in temperature and rainfall at different altitudes. This creates a variety of ecological zones which are situated one on top of the other where different types of animals and plants can survive. So, instead of having to travel hundreds of miles to arrive in a different climate, Andean people can walk as little as 60 miles to go from a tropical forest in the lowlands to the frozen highlands. An Andean family group might make its base in the temperate zone located in the highlands, where family members would grow maize beans and garden vegetables.","This system, called a 'vertical economy', has many advantages in the harsh Andean climate. First, it gives a community access to a wide variety of foods and other products. Second, it protects them against the impact of harsh and unpredictable weather conditions - if frost or drought destroy the crop at one place, the community can fall back on the harvest in another. Andean farmers also plant several (sometimes dozens), of varieties of one crop like potatoes in a single field so that at least some plants will survive the season's unpredictable temperature and rainfall."]],wordIndex=new Set(["a","ability","about","accepted","achieve","adolescent","adult","against","aging","airports","allergies","although","altitude","among","an","ancient","and","andes","answers","apnea","are","artificial","as","aspirin","assume","at","attempt","australian","backlash","barrier","be","because","beneath","bilingualism","biodiversity","blame","brain","bridge","britain","british","bronze","building","business","but","by","by no means","can","careers","change","changing","charities","children","chinese","choice","cigarette","classification","classify","climate","climate change","cloud","coffee","collapse","college","collocation","completion","compression","conclude","conditioning","conservation","considerably","consumers","contrary","could","crust","cultural","culture","current","dangers","dazzle","death","decide","degree","dengue","destruction","destructive","diagram","digital","dinosaur","does","dressed","drought","during","earthquake","eating","ecological","endings","energy","engineer","environment","epicentre","extreme","fascination","features","fever","flowcharts","for","fresh","friction","from","frost","future","glaciers","ground","guitar","hacked","handling","harbour","harsh","harvest","he","headings","hello","heritage","highlands","history","how","human","hurricanes","i","ideas","ielts","if","image","impact","in","industry","influence","intelligence","intense","into","irrigation","is","islands","it","itself","jumping","keeping","knowledge","labels","landslide","language","lava","learning","light","lighthouse","living","lying","makers","malnutrition","management","massive","matching","measure","messenger","metabolism","microchips","migration","mobile","modern","moisture","molten","money","mountains","movement","movements","multiple","my","native","nature","of","on","organic","organisations","overcoming","overload","oxbridge","paper","paragraph","pharos","pills","planets","plastic","plate","pollution","portray","pottery","powerful","predict","pressure","primary","primary waves","production","programmes","psychology","rainforest","release","remote","research","reservoir","risks","robotics","rocket","scientifically","scratching","search","secondary","seismograph","sentence","shaky","shares","she","shedding","shock","shock wave","shopping","short","should","significant","since","sleep","smoke","some","soundings","sources","spiders","standards","statement","stone","structures","subterranean","summary","superstitions","surface","sustainability","sustainable","swallows","sydney","tables","taking","tectonic","tectonic plate","telephony","television","temperate","tested","textile","than","that","the","their","them","these","these days","they","this","those","tigers","titanic","to","trackers","transport","trash","tricks","trigger","truth","underground","understand","universities","unnoticed","unpredictable","until","value","video","violence","vocabulary","volcanic","volcanoes","vulnerable","water","wave","we","wealth","weather","whales","what","when","where","whether","which","wind","wisdom","with","without","working","works","worldly","would","you","your","youth"]);const embedded=null;const $=id=>document.getElementById(id),paths={clock:'M10 2h4M12 6a8 8 0 1 0 .01 0M12 10v4l3 1M18 7l2-2',grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',left:'M15 6l-6 6 6 6',right:'M9 6l6 6-6 6',down:'M6 9l6 6 6-6',book:'M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15',edit:'M12 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-7M10 14l1-4 8-8 3 3-8 8z',reset:'M3 10a9 9 0 1 1 2 8M3 4v6h6',check:'M12 2a10 10 0 1 0 .01 0M7 12l3 3 7-7',play:'M7 5v14l11-7z',pause:'M8 5v14M16 5v14'}
+const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[k]+'"/></svg>'
+document.querySelectorAll('[data-i]').forEach(el=>el.outerHTML=icon(el.dataset.i))
+const art='<svg viewBox="0 0 370 135" aria-hidden="true"><circle cx="250" cy="48" r="30" fill="#ecc583"/><path fill="#cadfd4" d="M0 135L94 88 135 95 195 51 225 77 260 60 286 73 340 32 370 56V135Z"/><path fill="#90b8a6" d="M15 135L125 99 170 106 232 77 270 92 325 44 370 66V135Z"/><path fill="#659481" d="M78 135L160 119 211 105 267 71 307 91 370 63V135Z"/><path fill="#416f60" d="M135 135L228 116 291 99 330 85 370 79V135Z"/><path fill="#204e42" d="M186 135L285 120 370 95V135Z"/>'+Array.from({length:75},(_,j)=>{let x=225+j*2,y=134-(x-225)*.26+Math.sin(j/5)*3,h=4+(j*j%17)*(x-205)*.013;return '<path fill="#204e42" transform="translate('+x+' '+y+') scale('+h/20+')" d="M0-20L-4-9H-2L-6-3H-3L-7 3H7L3-3H6L2-9H4Z"/>'}).join('')+'<path stroke="#42675b" stroke-width="1.4" fill="none" d="M175 37q5-1 9 4 1-5 7-6M200 25q4 0 6 3 1-4 5-5M208 46q3-1 6 2 2-4 5-4"/></svg>'
+const questions=[
+['Who concluded that earthquakes are the result of the movements of tectonic plates?','How many types of shock waves are there?','Which shock waves are stronger?','What do tectonic plates sit on?','What kind of earthquake is caused by subterranean experiments?'],
+['What do the extreme weather conditions in the Andes make difficult?','In which area high in the Andes might a family live?'],
+['How long does it take for a patient to experience symptoms?','What is another name for Dengue?','Where was the first outbreak of Asian haemorrhagic fever recognised?'],
+['Which of the senses is described here as being involved in mating?','Which species swims upside down while eating?','What can bottlenose dolphins follow from under the water?'],
+['How can the cognitive development of babies be assured before birth?','What is the main cause of absenteeism from school in underfed children?','What factor most supports the future economic expansion of the ‘Next 11’ countries?','Who would benefit most immediately from effective nutritional programmes in developing countries?'],
+['What processes probably take place in the body during non-rapid-eye movement (NREM) sleep?','What are dreams principally concerned with?','How do dreams frequently seem?']]
+let id=0,values={},controls=[],size=1,running=false,elapsed=0,start,checked=false
+let profile=null,pending=Promise.resolve(),creating=false
+const bytes=new TextEncoder(),encode=b=>Array.from(new Uint8Array(b)),storageKey=n=>'readwell.user.'+n.toLowerCase()
+const sessionName='readwell.active.v1'
+function sessionKey(id,action,user){
+ return new Promise((resolve,reject)=>{
+ const open=indexedDB.open('ReadwellSessions',1)
+ open.onupgradeneeded=()=>open.result.createObjectStore('tabs')
+ open.onerror=()=>reject(open.error)
+ open.onblocked=()=>reject(Error('Storage unavailable'))
+ open.onsuccess=()=>{
+ const db=open.result,tx=db.transaction('tabs','readwrite'),store=tx.objectStore('tabs')
+ const req=action==='save'?store.put({...user,updated:Date.now()},id):action==='delete'?store.delete(id):store.get(id)
+ if(action==='save'){
+ const cursor=store.openCursor()
+ cursor.onsuccess=()=>{let c=cursor.result;if(!c)return;if(c.value.updated<Date.now()-86400000)c.delete();c.continue()}
+ }
+ tx.oncomplete=()=>resolve(req.result)
+ tx.onabort=()=>reject(tx.error)
+ db.close()
+ }
+ })
+}
+async function remember(user){
+ const token=crypto.randomUUID()
+ await sessionKey(token,'save',user)
+ sessionStorage.setItem(sessionName,token)
+}
+async function forget(){
+ try{
+ const token=sessionStorage.getItem(sessionName)
+ sessionStorage.removeItem(sessionName)
+ if(token)await sessionKey(token,'delete')
+ }catch{}
+}
+async function resume(){
+ try{
+ const token=sessionStorage.getItem(sessionName)
+ if(!token)return
+ const user=await sessionKey(token,'get')
+ if(!user||Date.now()-user.updated>86400000)throw Error()
+ const record=JSON.parse(localStorage.getItem(storageKey(user.name)))
+ const data=await crypto.subtle.decrypt({name:'AES-GCM',iv:new Uint8Array(record.iv)},user.key,new Uint8Array(record.data))
+ values=JSON.parse(new TextDecoder().decode(data))
+ profile=user;id=values.last||0;$('account').textContent='My progress'
+ }catch{await forget()}
+ finally{await load(id);document.body.inert=false}
+}
+
+function guest(){try{return JSON.parse(localStorage.readwell3||'{}')}catch{return {}}}
+values=guest();id=values.last||0
+async function storeProfile(user,json){
+ const iv=crypto.getRandomValues(new Uint8Array(12))
+ const data=await crypto.subtle.encrypt({name:'AES-GCM',iv},user.key,bytes.encode(json))
+ localStorage.setItem(storageKey(user.name),JSON.stringify({salt:user.salt,iv:encode(iv),data:encode(data)}))
+}
+function persist(){
+ const user=profile,json=JSON.stringify(values)
+ if(!user){try{localStorage.readwell3=json}catch{$('warning').hidden=false}return}
+ pending=pending.then(()=>storeProfile(user,json)).then(()=>{$('warning').hidden=true},()=>{$('warning').hidden=false})
+}
+function save(){values.last=id;values[id]=controls.map(c=>c.value);persist()}
+function passwordVisibility(show){
+ $('password').type=show?'text':'password'
+ $('reveal').title=show?'Hide password':'Show password'
+ $('reveal').setAttribute('aria-label',$('reveal').title)
+}
+$('reveal').onclick=()=>passwordVisibility($('password').type==='password')
+function offerPasswordSave(name,secret){
+ // Delegate storage to the browser only after the local profile has been verified.
+ if(!window.isSecureContext||location.protocol!=='https:'&&location.hostname!=='127.0.0.1'&&location.hostname!=='localhost')return
+ if(!('PasswordCredential' in window)||!navigator.credentials?.store||window.top!==window)return
+ try{
+  const login=new PasswordCredential({id:name,password:secret})
+  navigator.credentials.store(login).catch(()=>{})
+ }catch{}
+}
+function authMode(create){
+ if(create!==creating){$('password').value='';$('username').value=''}
+ passwordVisibility(false)
+ $('password').placeholder=create?'At least 8 characters':''
+ $('authInfo').textContent=create?'Use a unique password. Your account and scores stay in this browser. Clearing site data removes them.':'Use your local Readwell account in this browser. Clearing site data removes your progress.'
+ creating=create
+ $('authTitle').textContent=$('submitLogin').textContent=create?'Create account':'Log in'
+ $('swap').textContent=create?'Already registered? Log in':'Create an account'
+ $('copy').hidden=!create||!Object.keys(values).some(k=>Array.isArray(values[k])&&values[k].some(Boolean))
+ $('password').autocomplete=create?'new-password':'current-password'
+ $('error').textContent=''
+}
+$('swap').onclick=()=>{authMode(!creating);$('username').focus()}
+$('login').addEventListener('close',()=>{passwordVisibility(false);$('auth').reset();authMode(false)})
+$('account').onclick=()=>{
+ if(profile)return dashboard()
+ authMode(false);$('login').showModal();$('username').focus()
+}
+$('auth').onsubmit=async e=>{
+ e.preventDefault()
+ if($('submitLogin').disabled)return
+ passwordVisibility(false)
+ const name=$('username').value.trim(),secret=$('password').value,mode=creating
+ if(!name){$('error').textContent='Enter a username.';return}
+ $('submitLogin').disabled=$('swap').disabled=true
+ $('error').textContent='Please wait…'
+ try{
+ const record=JSON.parse(localStorage.getItem(storageKey(name)))
+ if(mode&&record){$('error').textContent='This username is taken. Log in or choose another.';return}
+ const salt=record?.salt||encode(crypto.getRandomValues(new Uint8Array(16)))
+ const material=await crypto.subtle.importKey('raw',bytes.encode(secret),'PBKDF2',false,['deriveKey'])
+ const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:new Uint8Array(salt),iterations:600000,hash:'SHA-256'},material,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])
+ if(!$('login').open)return
+ const user={name,salt,key}
+ let state={}
+ if(mode){
+ if($('importGuest').checked)state=structuredClone(values)
+ await storeProfile(user,JSON.stringify(state))
+ }else{
+ if(!record)throw Error()
+ const data=await crypto.subtle.decrypt({name:'AES-GCM',iv:new Uint8Array(record.iv)},key,new Uint8Array(record.data))
+ state=JSON.parse(new TextDecoder().decode(data))
+ }
+ if(!$('login').open)return
+ try{await remember(user)}catch{$('sessionNotice').hidden=false}
+ if(!$('login').open){await forget();return}
+ offerPasswordSave(name,secret)
+ profile=user;values=state;$('login').close()
+ $('account').textContent='My progress';await switchReader();dashboard()
+ }catch{$('error').textContent=mode?'Could not save the account. Check browser storage.':'Check your username and password, and use the browser where you registered.'}
+ finally{$('submitLogin').disabled=$('swap').disabled=false}
+}
+function dashboard(){
+ const entries=Object.entries(values.results||{}).sort((a,b)=>b[1].date-a[1].date)
+ const perfect=entries.filter(([i,r])=>r.best===tasks[i][2].length).length
+ $('owner').textContent=profile.name
+ $('stats').textContent=entries.length+' of '+tasks.length+' completed'
+ $('perfect').textContent=perfect+' perfect score'+(perfect===1?'':'s')
+ $('completion').value=entries.length;$('completion').max=tasks.length
+ $('initial').textContent=Array.from(profile.name)[0].toUpperCase()
+ $('medals').textContent=[[entries.length,'First finish'],[perfect,'Perfect score'],[entries.length>=10,'10 tasks completed'],[entries.some(([i])=>i>=100&&i<115),'Full test completed']].filter(a=>a[0]).map(a=>'★ '+a[1]).join('    ')||'Answer every question and click Check answers to earn your first achievement.'
+ $('history').replaceChildren()
+ for(const [i,r] of entries){
+ const b=document.createElement('button')
+ b.textContent=nameOf(+i)+(i<100?' · '+tasks[i][1]:'')
+ const s=document.createElement('small')
+ s.textContent='Best '+r.best+'/'+tasks[i][2].length+' · Latest '+r.last+'/'+tasks[i][2].length+' · '+new Date(r.date).toLocaleDateString()
+ b.append(s);b.onclick=()=>{$('progressView').close();load(+i)}
+ $('history').append(b)
+ }
+ $('progressView').showModal();$('progressView').scrollTop=0;$('history').scrollTop=0
+}
+$('logout').onclick=async()=>{
+ await pending
+ if(!$('warning').hidden&&!confirm('Some progress could not be saved. Log out anyway?'))return
+ await forget();$('sessionNotice').hidden=true
+ profile=null;values=guest();$('progressView').close();$('account').textContent='Log in';await switchReader()
+}
+const pad=n=>String(n).padStart(2,'0')
+function tick(){let t=Math.floor((elapsed+(running?Date.now()-start:0))/1000);$('time').textContent=pad(Math.floor(t/60))+':'+pad(t%60);$('play').innerHTML=icon(running?'pause':'play')}
+$('timer').onclick=()=>{if(running)elapsed+=Date.now()-start;else start=Date.now();running=!running;tick()};setInterval(tick,1000)
+const groups=[...new Set(tasks.map(t=>t[0]))]
+$('group').innerHTML=groups.map(g=>'<option>'+g+'</option>').join('')
+function nameOf(i){let [g,t]=tasks[i];return i<100?'Activity '+pad(i+1):i<115?(i<110?'Academic':'General')+' '+t:t}
+function libraryList(){
+ $('list').innerHTML=''
+ tasks.forEach(([g,t,k],i)=>{let label=nameOf(i)+(i<100?' · '+t:'')
+ if(g!==$('group').value||!label.toLowerCase().includes($('search').value.toLowerCase()))return
+ let b=document.createElement('button');b.setAttribute('aria-current',i===id);b.textContent=label;let s=document.createElement('small');s.textContent=values.results?.[i]?'✓ Best '+values.results[i].best+' / '+k.length:(values[i]||[]).filter(v=>v.trim()).length+' / '+k.length;b.append(s);b.onclick=()=>{$('modal').close();load(i)};$('list').append(b)})
+ $('list').scrollTop=0;if(!$('list').children.length)$('list').textContent='No matching tasks in this category.'
+}
+$('group').onchange=()=>{$('search').value='';libraryList()};$('search').oninput=libraryList
+$('choose').onclick=$('library').onclick=()=>{$('group').value=tasks[id][0];$('group').onchange();$('modal').showModal()}
+function tab(a){document.querySelector('section').classList.toggle('answering',!!a);[...$('tabs').children].forEach((b,j)=>(b.classList.toggle('primary',j===a),b.setAttribute('aria-pressed',j===a)))}
+;[...$('tabs').children].forEach((b,i)=>b.onclick=()=>tab(i))
+$('prev').onclick=()=>load(id-1);$('next').onclick=()=>load(id+1)
+function zoom(d){size=Math.max(.85,Math.min(2.5,size+d));$('zoom').firstChild.disabled=size<=.85;$('zoom').lastChild.disabled=size>=2.5;$('reading').style.fontSize=15*size+'px';document.querySelectorAll('.figure img').forEach(im=>im.style.maxWidth=Math.max(1,size)*100+'%')}
+$('zoom').firstChild.onclick=()=>zoom(-.15);$('zoom').lastChild.onclick=()=>zoom(.15)
+function update(){
+ let n=controls.filter(c=>c.value.trim()).length
+ $('count').textContent=n+' of '+controls.length+' answered'
+ $('reset').disabled=!n
+ let p=document.querySelector('progress');p.max=controls.length;p.value=n
+ if(checked){controls.forEach(c=>{c.parentNode.className='';c.nextSibling.textContent=''});checked=false;$('score').textContent=''}
+ save()
+}
+const escapeText=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+
+const types=[[7,'Short answer questions'],[15,'Diagram labels'],[21,'Flowcharts and notes'],[25,'Tables and maps'],[33,'Sentence completion'],[37,'Summary completion'],[42,'Sentence endings'],[45,'Paragraph headings'],[48,'Paragraph matching'],[57,'Classification'],[65,'Matching features'],[76,'Multiple choice'],[90,'True, False or Not given'],[100,'Yes, No or Not given']]
+function renderReader(i,title,pages){
+ const blocks=[]
+ const heading=i>=100&&i<115?tasks[i][0]+' · '+title:title
+ pages.forEach((k,j)=>{
+ let ps=i<2?passages[i]:books[k]
+ if(i>=76&&i<100)ps=ps.slice(0,-tasks[i][2].length)
+ if(k.startsWith('s'))ps=ps.slice(0,1)
+ if(k==='164')return
+ if(pages.length>1)blocks.push('<h3 class=page>Page '+(+k+54)+'</h3>')
+ if(i===100&&j===1)ps=ps.filter(t=>t!=='F')
+ let letter=0
+ for(let [line,t] of ps.entries()){
+ if(!t.trim())continue
+ if(i===100&&j===0&&t.length>220&&letter<4)t='ABCD'[letter++]+'   '+t
+ if(i===100&&j===1&&(t.startsWith('Using data')||t.startsWith('Of course')))t=(t.startsWith('Using')?'E':'F')+'   '+t
+ let h=/^(?:Questions?\s*\d|READING PASSAGE|SECTION |IELTS Reading Tasks|• TEST)/i.test(t)&&t.length<85
+ blocks.push('<p class="selectable '+(h?'subhead':t.length<130?'short':'')+'">'+escapeText(t)+'</p>')
+ for(const [at,src,caption] of figures[k]||[])if(at===line)blocks.push(graphic(src,caption))
+ }
+ for(const [at,src,caption] of figures[k]||[])if(at===-1)blocks.push(graphic(src,caption))
+ })
+ return '<div class="scene">'+art+'<h1 class=selectable>'+escapeText(heading)+'</h1></div>'+blocks.join('')
+}
+function prompts(i,key,pages){
+ if(i===6)return ['What does the digital world expand for digital natives?','What standard do older people measure online communication against?',"How might young people’s lives be described nowadays?"]
+ if(i>=76&&i<100)return books[pages[0]].slice(-key.length).map(t=>t.replace(/^[1-9З]\s+/,''))
+ if(i>=139)return [books[pages[0]][1]]
+ return questions[i]
+}
+let blocks=[],selectionParts=[]
+function highlights(){return ((values.highlights??={})[id]??={})}
+function paint(){
+ const saved=highlights()
+ blocks.forEach((el,index)=>{
+ let t=el.textContent,from=0
+ const nodes=[]
+ for(const [a,b,color] of saved[index]||[]){
+ nodes.push(t.slice(from,a))
+ const m=document.createElement('mark');m.className=color;m.textContent=t.slice(a,b);m.title='Click to remove highlight'
+ m.onclick=e=>{e.preventDefault();if(!getSelection().isCollapsed)return;selectionParts=[[index,a,b]];applyColor('erase')}
+ nodes.push(m);from=b
+ }
+ el.replaceChildren(...nodes,t.slice(from))
+ })
+}
+function initHighlights(){
+ blocks=[...document.querySelectorAll('#reading .selectable,#form label span')]
+ selectionParts=[];arm(null);closePalette();paint()
+}
+function applyColor(color,authorized=false){
+ let saved=highlights()
+ if(color==='clear'){
+ if(!authorized)return ask('Clear highlights?', 'This removes all highlights from the current task. Your answers will stay saved.',()=>applyColor('clear',true))
+ values.highlights[id]={}
+ }else{
+ if(!selectionParts.length)return
+ for(const [index,a,b] of selectionParts){
+ let spans=[]
+ for(const [x,y,c] of saved[index]||[]){
+ if(x<a)spans.push([x,Math.min(y,a),c])
+ if(y>b)spans.push([Math.max(x,b),y,c])
+ }
+ if(color!=='erase')spans.push([a,b,color])
+ saved[index]=spans.sort((x,y)=>x[0]-y[0])
+ }
+ }
+ getSelection().removeAllRanges();selectionParts=[];paint();persist();closePalette()
+}
+const palette=$('palette'),marker=$('marker')
+let anchor=null,armed=null
+marker.setAttribute('aria-controls','palette')
+function closePalette(){
+ palette.hidden=true;anchor=null;marker.setAttribute('aria-expanded','false')
+}
+function arm(tool){
+ armed=tool
+ marker.classList.toggle('active',!!tool)
+ marker.style.setProperty('--ink',({mint:'#71d9ae',rose:'#ff99b7',yellow:'#ffda55',erase:'#789189'})[tool]||'#f0c74f')
+ marker.title=tool?'Select text to apply this tool. Press Escape to cancel.':'Highlight text'
+}
+function positionPalette(){
+ if(!anchor)return
+ const rect=anchor.getBoundingClientRect(),w=palette.offsetWidth,h=palette.offsetHeight
+ let top=(anchor===marker&&innerWidth>820)||rect.top<h+12?rect.bottom+9:rect.top-h-9
+ palette.style.top=Math.max(6,Math.min(innerHeight-h-6,top))+'px'
+ palette.style.left=Math.max(6,Math.min(innerWidth-w-6,(rect.left+rect.right-w)/2))+'px'
+}
+function openPalette(target){
+ anchor=target;palette.hidden=false
+ marker.setAttribute('aria-expanded','true')
+ $('define').hidden=!selectionParts.length||selectionParts.length>1||!safeWord(cleanWord(getSelection().toString()))
+ const empty=!Object.values(highlights()).some(a=>a.length)
+ palette.querySelector('[data-color=clear]').disabled=empty
+ palette.querySelector('[data-color=erase]').disabled=empty
+ positionPalette()
+}
+palette.onpointerdown=e=>e.preventDefault()
+palette.onclick=e=>{
+ const button=e.target.closest('button')
+ if(!button)return
+ if(button.id==='define')return defineSelected()
+ const tool=button.dataset.color
+ closePalette()
+ if(tool==='clear'||selectionParts.length){arm(null);applyColor(tool)}
+ else arm(tool)
+}
+marker.onpointerdown=e=>e.preventDefault()
+marker.onclick=e=>{
+ arm(null)
+ if(!palette.hidden){closePalette();return}
+ openPalette(marker)
+ if(!e.detail)palette.querySelector('button').focus()
+}
+function readSelection(){
+ const s=getSelection()
+ selectionParts=[]
+ if(vocabBox.open||!s.rangeCount||s.isCollapsed){if(anchor!==marker)closePalette();return}
+ const r=s.getRangeAt(0)
+ blocks.forEach((el,j)=>{
+ if(!r.intersectsNode(el))return
+ const prefix=node=>{let p=document.createRange();p.selectNodeContents(el);p.setEnd(r[node+'Container'],r[node+'Offset']);return p.toString().length}
+ let a=el.contains(r.startContainer)?prefix('start'):0,b=el.contains(r.endContainer)?prefix('end'):el.textContent.length
+ if(b>a&&el.textContent.slice(a,b).trim())selectionParts.push([j,a,b])
+ })
+ if(selectionParts.length)openPalette(r)
+ else closePalette()
+}
+document.addEventListener('selectionchange',readSelection)
+document.addEventListener('pointerup',e=>{
+ if(armed===null||e.target.closest('#palette,#marker')||getSelection().isCollapsed)return
+ readSelection()
+ if(selectionParts.length){const tool=armed;arm(null);applyColor(tool)}
+})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(palette.contains(document.activeElement))marker.focus();arm(null);closePalette()}})
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('#palette,#marker'))closePalette()})
+window.addEventListener('resize',positionPalette)
+document.addEventListener('scroll',()=>{if(anchor)closePalette()},true)
+const partCache=new Map()
+function fetchPart(name){
+ if(!partCache.has(name)){
+ const p=(async()=>{
+ if(embedded){
+ const raw=embedded[name]
+ if(typeof raw!=='string')return raw
+ const bytes=Uint8Array.from(atob(raw),c=>c.charCodeAt(0))
+ return await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
+ }
+ const response=await fetch('study/'+name+'.json')
+ if(!response.ok)throw Error()
+ return response.json()
+ })().catch(e=>{partCache.delete(name);throw e})
+ partCache.set(name,p)
+ }
+ return partCache.get(name)
+}
+let requestTask=0
+function load(i){
+ if(i<0||i>=tasks.length)return
+ const ticket=++requestTask
+ const message=$('fetching')
+ message.hidden=true
+ if(i<2||tasks[i][3].every(k=>books[k]))return display(i)
+ const bundle=taskParts[i]
+ const delay=setTimeout(()=>{if(ticket===requestTask){message.textContent='Opening '+nameOf(i)+'…';message.hidden=false}},180)
+ return fetchPart('lesson-'+bundle).then(data=>{
+ clearTimeout(delay)
+ Object.assign(books,data.books);Object.assign(figures,data.figures)
+ if(ticket===requestTask){message.hidden=true;display(i)}
+ }).catch(err=>{
+ clearTimeout(delay)
+ if(ticket!==requestTask)return
+ if(!controls.length)display(0)
+ message.innerHTML='Could not load this task. <button>Retry</button><button class=plain aria-label="Dismiss">✕</button>'
+ message.hidden=false
+ message.firstElementChild.onclick=()=>load(i)
+ message.lastElementChild.onclick=()=>{message.hidden=true;if(!controls.length)load(0)}
+ })
+}
+function graphic(src,label){
+ return '<div class=figure><img alt="'+escapeText(label)+'" src="data:image/png;base64,'+src+'"></div>'
+}
+function enlargeImage(img){
+ const big=$('enlarge').querySelector('img')
+ big.src=img.src;big.alt=img.alt;big.className=''
+ $('full').textContent='Actual size'
+ $('full').onclick=()=>{$('full').textContent=big.classList.toggle('full')?'Fit diagram':'Actual size'}
+ $('enlarge').showModal()
+}
+const vocabBox=$('words'),output=$('wordContent'),field=$('query')
+let wordRequest=0,deck=[],reviewTotal=0
+const wordBank=()=>values.wordBank??={}
+const cleanWord=w=>w.trim().toLowerCase().replace(/[’‘]/g,"'").replace(/^[^a-z]+|[^a-z]+$/g,'').replace(/'s$/,'').replace(/\s+/g,' ')
+const safeWord=w=>/^[a-z]+(?:[ '-][a-z]+){0,3}$/.test(w)&&w.length<=60
+function wordMode(mode){
+ wordRequest++
+ $('credits').open=false
+ $('savedList').textContent='Saved words ('+Object.keys(wordBank()).length+')'
+ $('review').disabled=!Object.keys(wordBank()).length
+ for(const n of ['review','savedList'])$(n).classList.toggle('on',n===mode)
+ if(!vocabBox.open)vocabBox.showModal()
+ vocabBox.scrollTop=0
+}
+function savedWords(){
+ field.value='';wordMode('savedList')
+ const words=Object.entries(wordBank()).sort((a,b)=>b[1].date-a[1].date)
+ output.replaceChildren()
+ if(!words.length){
+ output.innerHTML='<div class=hint><b>Build your word list</b><p>Select a word in a passage or question and choose <b>Define</b>. Save it here to practise with flashcards.</p></div><h3>Try a word</h3>'
+ const options=(blocks[1]?.textContent||'').toLowerCase().match(/[a-z]{7,}/g)||[]
+ const seen=new Set()
+ for(const w of [...options,'fascination','climate','predict']){
+ if(!wordIndex.has(w)||seen.has(w))continue
+ seen.add(w);wordRow(w,'')
+ if(seen.size===3)break
+ }
+ }else for(const [w,v] of words)wordRow(w,v.meaning)
+}
+function wordRow(w,description){
+ const b=document.createElement('button')
+ b.className='wordlink'
+ b.innerHTML='<span>'+escapeText(w)+'<small>'+escapeText(description||'')+'</small></span>'+icon('right')
+ b.onclick=()=>showWord(w)
+ output.append(b)
+}
+function speak(w){
+ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return
+ const msg=new SpeechSynthesisUtterance(w)
+ msg.lang='en-GB';msg.rate=.85
+ msg.onerror=e=>{if(e.error!=='interrupted'&&e.error!=='canceled'&&$('speechNote'))$('speechNote').textContent='English audio is unavailable on this device.'}
+ speechSynthesis.cancel();speechSynthesis.speak(msg)
+}
+const listen='<button class="plain listen" aria-label="Hear pronunciation" title="Hear pronunciation"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></svg></button>'
+function wireAudio(w){
+ const el=output.querySelector('.listen')
+ if(!el)return
+ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)el.remove()
+ else el.onclick=()=>speak(w)
+}
+const baseForms=w=>[w,w.replace(/ies$/,'y'),w.replace(/s$/,''),w.replace(/es$/,''),w.replace(/ed$|ing$/,''),w.replace(/(ed|ing)$/,'e'),w.replace(/([a-z])\1(ing|ed)$/,'$1'),w.replace(/ly$/,''),w.replace(/-/g,' ')]
+function sentence(s,w,lemma){
+ const html=escapeText(s)
+ return html.replace(/[a-z]+(?:-[a-z]+)*/gi,t=>[w,lemma].includes(t.toLowerCase())?'<em>'+t+'</em>':t)
+}
+function linkFor(w){
+ return '<a class=outside target=_blank rel="noopener noreferrer" href="https://en.wiktionary.org/wiki/'+encodeURIComponent(w.replace(/ /g,'_'))+'#English">More meanings on Wiktionary ↗</a>'
+}
+async function showWord(raw,context=''){
+ const w=cleanWord(raw)
+ wordMode('entry');field.value=w
+ const ticket=wordRequest
+ if(!safeWord(w)){output.textContent='Enter an English word or a short phrase.';return}
+ output.innerHTML='<span class=muted>Looking up '+escapeText(w)+'…</span>'
+ let d,lemma=w
+ const existing=Object.hasOwn(wordBank(),w)?wordBank()[w]:null
+ try{
+ const chunk=await fetchPart('dict-'+w[0])
+ const first=baseForms(w).find(t=>Object.hasOwn(chunk,t))
+ if(first){
+ d=chunk[first]
+ if(typeof d==='string'){lemma=d;d=(lemma[0]===first[0]?chunk:await fetchPart('dict-'+lemma[0]))[lemma]}
+ else lemma=first
+ }
+ }catch{
+ if(ticket!==wordRequest)return
+ if(!existing){output.innerHTML='<p>Could not load this dictionary entry.</p><button>Retry</button>';output.querySelector('button').onclick=()=>showWord(w,context);return}
+ }
+ if(ticket!==wordRequest||!vocabBox.open)return
+ if(!d&&existing)d=[[[existing.pos,existing.meaning]],existing.example?[existing.example]:[],existing.phrases||[]]
+ if(!d){
+ output.innerHTML='<div class=wordline><h2>'+escapeText(w)+'</h2></div><p>This word isn’t in the reading dictionary. Try a base form or check the spelling.</p>'
+ if(w.includes(' ')||w.includes('-'))for(const t of new Set(w.split(/[ -]/)))if(wordIndex.has(t))wordRow(t,'')
+ output.insertAdjacentHTML('beforeend',linkFor(w));return
+ }
+ const [senses,examples,phrases]=d
+ const [pos,meaning]=senses[0]
+ const exampleList=[...examples]
+ const extra=context||existing?.context
+ if(extra&&extra.length<270&&extra.length>14&&!exampleList.some(t=>t.includes(extra)||extra.includes(t))&&exampleList.length<2)exampleList.push(extra)
+ const meanings=senses.map(([type,text])=>'<p><span class=pos>'+escapeText(type)+'</span>'+escapeText(text)+'</p>').join('')
+ output.innerHTML='<div class="row wordline"><h2>'+escapeText(w)+'</h2>'+listen+'<button class="push keep"></button></div><small id=speechNote></small>'+
+ (lemma!==w?'<small>Base form · '+escapeText(lemma)+'</small>':'')+meanings+
+ (exampleList.length?'<h3>Examples</h3><div class=usage>'+exampleList.slice(0,2).map(t=>'<p>'+sentence(t,w,lemma)+'</p>').join('')+'</div>':'')+
+ (phrases.length?'<h3>Collocations</h3><div class=phrases>'+phrases.map(t=>'<span>'+escapeText(t)+'</span>').join('')+'</div>':'')+linkFor(w)
+ wireAudio(w)
+ const keep=output.querySelector('.keep')
+ function sync(){
+ const has=Object.hasOwn(wordBank(),w)
+ keep.setAttribute('aria-pressed',has);keep.textContent=has?'✓ Saved':'+ Save'
+ keep.title=has?'Remove from saved words':'Save for review'
+ const n=Object.keys(wordBank()).length
+ $('savedList').textContent='Saved words ('+n+')';$('review').disabled=!n
+ }
+ keep.onclick=()=>{
+ if(Object.hasOwn(wordBank(),w))delete wordBank()[w]
+ else wordBank()[w]={date:Date.now(),meaning,pos,example:exampleList[0]||'',phrases,context:extra||''}
+ persist();sync()
+ }
+ sync()
+}
+function startReview(){
+ field.value='';wordMode('review')
+ deck=Object.keys(wordBank());reviewTotal=deck.length
+ for(let j=deck.length-1;j>0;j--){let k=Math.floor(Math.random()*(j+1));[deck[j],deck[k]]=[deck[k],deck[j]]}
+ drawCard()
+}
+function drawCard(back=false){
+ vocabBox.scrollTop=0
+ if(!deck.length){
+ output.innerHTML='<div class=cardFace><h2>Review complete</h2><p>You practised '+reviewTotal+' word'+(reviewTotal===1?'':'s')+'.</p></div><div class=reviewButtons><button>Review again</button></div>'
+ output.querySelector('button').onclick=startReview;return
+ }
+ const w=deck[0],entry=wordBank()[w]
+ output.innerHTML='<div class=cardFace><small>'+deck.length+' left to review</small><h2>'+escapeText(w)+'</h2>'+listen+'<small id=speechNote></small>'+(back?'<p>'+escapeText(entry.meaning)+'</p>':'')+'</div>'+
+ (back?(entry.example?'<div class=usage><p>'+sentence(entry.example,w,w)+'</p></div>':'')+'<div class=reviewButtons><button>Practise again</button><button class=primary>Got it</button></div>':'<div class=reviewButtons><button class=primary>Show meaning</button></div>')
+ wireAudio(w)
+ output.querySelectorAll('.reviewButtons button').forEach((button,i)=>button.onclick=()=>{
+ if(!back)return drawCard(true)
+ const word=deck.shift();if(!i)deck.push(word)
+ drawCard()
+ })
+}
+$('review').onclick=startReview;$('savedList').onclick=savedWords
+$('lookup').onsubmit=e=>{e.preventDefault();field.blur();showWord(field.value)}
+$('vocab').onclick=()=>{arm(null);closePalette();savedWords()}
+vocabBox.onclose=()=>{wordRequest++;output.replaceChildren();field.value='';deck=[];getSelection().removeAllRanges()}
+function defineSelected(){
+ const part=selectionParts[0]
+ if(!part)return
+ const [j,a,b]=part,text=blocks[j].textContent
+ const w=text.slice(a,b),left=text.slice(0,a).split(/[.!?]\s+/).pop(),right=text.slice(b).split(/(?<=[.!?])\s+/)[0]
+ arm(null);closePalette();getSelection().removeAllRanges()
+ showWord(w,(left+w+right).trim().slice(0,280))
+}
+
+async function switchReader(){
+ const target=values.last||0
+ controls=[];blocks=[];selectionParts=[]
+ $('reading').replaceChildren();$('form').replaceChildren()
+ $('score').textContent='';$('enlarge').querySelector('img').removeAttribute('src')
+ $('history').replaceChildren();$('list').replaceChildren()
+ document.querySelector('main').inert=true
+ try{await load(target)}
+ finally{document.querySelector('main').inert=false}
+}
+function display(i){
+ id=i;tab(0);elapsed=0;running=false;tick();getSelection().removeAllRanges();checked=false;$('score').textContent=''
+ let [g,title,key,pages,labels]=tasks[i],q=prompts(i,key,pages)
+ $('choose').innerHTML=nameOf(i)+icon('down')
+ $('kind').textContent=i<100?types.find(t=>i<t[0])[1]:i<115?'40 questions':g
+ $('prev').disabled=!i;$('next').disabled=i===tasks.length-1
+ let reading=$('reading'),form=$('form')
+ reading.innerHTML=renderReader(i,title,pages)+'<button class="primary" id=source>Go to questions</button>'
+ for(const img of reading.querySelectorAll('.figure img')){
+ img.setAttribute('role','button');img.tabIndex=0;img.title='Enlarge diagram'
+ img.onclick=()=>enlargeImage(img)
+ img.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();enlargeImage(img)}}
+ }
+ $('source').onclick=()=>{tab(1);controls[0].focus()}
+ form.innerHTML='<div class=hint>'+(i<7?'Choose <b>no more than three words</b> from the passage for each answer.':g==='Statements'?'Read the passage and decide whether it supports the statement.':i>=76&&i<100?'Choose '+(i<90?'True, False':'Yes, No')+' or Not given for each statement.':'Follow the instructions in the passage. Enter answers in the order shown.')+'</div>'
+ controls=key.map((answer,j)=>{
+ let l=document.createElement('label'),item=q?q[j]:labels[j]||'Question '+(j+1)
+ let yn=['Yes','No'].includes(answer)||(answer==='Not given'&&(i>=90&&i<100||g==='Statements'&&(i>=207)||[102,103,104,105,106,108].includes(i)&&!(i===102&&j>=26||i===103&&(j<14||j>=26)||i===104&&j<30||i===105&&j<35||i===106&&j<32||i===108&&j<36)))
+ let opts=yn?['Yes','No','Not given']:['True','False','Not given'].includes(answer)?['True','False','Not given']:null
+ l.innerHTML='<b>'+(j+1)+'</b><span>'+escapeText(item)+'</span>'+(opts?'<select><option value="">Select an answer</option>'+opts.map(o=>'<option>'+o+'</option>').join('')+'</select>':'<input autocomplete="off" placeholder="Your answer" spellcheck="false">')+'<small></small>'
+ let c=l.children[2];c.value=values[i]?.[j]||'';c.oninput=update;form.append(l);return c})
+ reading.scrollTop=reading.scrollLeft=form.scrollTop=0;zoom(0);
+ const jump=$('jump')
+ jump.hidden=key.length<6
+ jump.innerHTML='<option value="">Jump</option>'+key.map((_,j)=>'<option value="'+j+'">Q'+(j+1)+'</option>').join('')
+ jump.onchange=()=>{if(jump.value==='')return;const c=controls[+jump.value];c.focus({preventScroll:true});c.parentNode.scrollIntoView({block:'center'});jump.value=''}
+ initHighlights();update()
+}
+function norm(s){return s.toLowerCase().replace(/1\s*\/\s*2|½/g,'.5').trim().replace(/^(the|a|an)\s+/,'').replace(/per cent|percent/g,'%').replace(/[^a-z0-9%]/g,'')}
+$('check').onclick=()=>{
+ let key=tasks[id][2],correct=0,first
+ let pair=({100:33,104:10})[id]
+ controls.forEach((c,j)=>{
+ let a=key[j],v=norm(c.value),ok=v&&a.split('/').map(norm).includes(v)
+ if(id===114&&j===39)ok=v.replace('and','').split('').sort().join('')==='defg'
+ if(id===112&&j===39)ok=v.replace('and','').split('').sort().join('')==='be'
+ if(id===110&&j<2)ok=['saturday'+(j?'thursday':'tuesday'),(j?'thursday':'tuesday')+'saturday'].includes(v.replace('and',''))
+ if(pair!=null&&(j===pair||j===pair+1))ok=[key[pair],key[pair+1]].map(norm).includes(v)&&(j===pair||v!==norm(controls[pair].value))
+ if(id===112&&j===4)ok=/^(2[.,]5|2\s*½|2\s+1\/2|two and a half)\s*(hours?|hrs?)$/i.test(c.value.trim())||v==='2hours30minutes'
+ if(a==='yeast/bacteria'||a==='bacteria/yeast')ok=ok&&(a==='yeast/bacteria'||v!==norm(controls[j-1].value))
+ if(ok)correct++;else first??=c
+ c.parentNode.className=ok?'good':'bad'
+ c.nextSibling.textContent=ok?'✓ Correct':(v?'Incorrect':'Unanswered')+' · '+a.split('/').join(' or ')
+ })
+ if(controls.every(c=>c.value.trim())){
+ values.results??={}
+ values.results[id]={best:Math.max(correct,values.results[id]?.best||0),last:correct,date:Date.now()}
+ persist()
+ }
+ checked=true;$('score').textContent=correct+' / '+key.length+' correct'
+ if(first)first.parentNode.scrollIntoView({block:'center'});else $('form').scrollTop=0
+}
+function ask(title,message,action){
+ $('actionTitle').textContent=title;$('actionText').textContent=message
+ $('proceed').onclick=()=>{$('confirmBox').close();action()}
+ $('confirmBox').showModal()
+}
+$('reset').onclick=()=>ask('Clear answers?', 'This clears your answers for this task. Your highlights and previous scores will stay saved.',()=>{
+ controls.forEach(c=>c.value='');update();$('form').scrollTop=0;controls[0].focus({preventScroll:true})
+})
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{
+ if(e.target!==d)return
+ const r=d.getBoundingClientRect()
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()
+}))
+document.body.inert=true;resume()
+</script></html>
